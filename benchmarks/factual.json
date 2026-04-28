@@ -1,0 +1,1199 @@
+[
+  {
+    "type": "factual",
+    "prompt": "What is the capital of France?",
+    "expected": "Paris",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What planet is known as the Red Planet?",
+    "expected": "Mars",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered gravity?",
+    "expected": "Newton",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the largest ocean?",
+    "expected": "Pacific",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was the first US president?",
+    "expected": "Washington",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses a bat and ball?",
+    "expected": "Cricket",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does CPU stand for?",
+    "expected": "Central Processing Unit",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Japan?",
+    "expected": "Tokyo",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What gas do plants use?",
+    "expected": "Carbon dioxide",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who wrote Hamlet?",
+    "expected": "Shakespeare",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "How many players in a soccer team?",
+    "expected": "11",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is RAM?",
+    "expected": "Random Access Memory",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Italy?",
+    "expected": "Rome",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is H2O?",
+    "expected": "Water",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered America?",
+    "expected": "Columbus",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a racket?",
+    "expected": "Tennis",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does HTML stand for?",
+    "expected": "HyperText Markup Language",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Germany?",
+    "expected": "Berlin",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What organ pumps blood?",
+    "expected": "Heart",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was the first man on Moon?",
+    "expected": "Armstrong",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport is played at Wimbledon?",
+    "expected": "Tennis",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does AI stand for?",
+    "expected": "Artificial Intelligence",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Canada?",
+    "expected": "Ottawa",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What gas do humans breathe?",
+    "expected": "Oxygen",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who led India independence?",
+    "expected": "Gandhi",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a shuttlecock?",
+    "expected": "Badminton",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does URL stand for?",
+    "expected": "Uniform Resource Locator",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of India?",
+    "expected": "New Delhi",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is NaCl?",
+    "expected": "Salt",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who built pyramids?",
+    "expected": "Egyptians",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a puck?",
+    "expected": "Hockey",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does API stand for?",
+    "expected": "Application Programming Interface",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Spain?",
+    "expected": "Madrid",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the unit of temperature?",
+    "expected": "Celsius",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who painted Mona Lisa?",
+    "expected": "Da Vinci",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a hoop?",
+    "expected": "Basketball",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does OS stand for?",
+    "expected": "Operating System",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Egypt?",
+    "expected": "Cairo",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the unit of force?",
+    "expected": "Newton",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who invented telephone?",
+    "expected": "Bell",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a club?",
+    "expected": "Golf",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does LAN stand for?",
+    "expected": "Local Area Network",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of China?",
+    "expected": "Beijing",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is HCl commonly called?",
+    "expected": "Hydrochloric acid",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered penicillin?",
+    "expected": "Fleming",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses skis?",
+    "expected": "Skiing",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does SQL stand for?",
+    "expected": "Structured Query Language",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Brazil?",
+    "expected": "Brasilia",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What gas is essential for combustion?",
+    "expected": "Oxygen",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was Napoleon?",
+    "expected": "Emperor",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses gloves and ring?",
+    "expected": "Boxing",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does GPU stand for?",
+    "expected": "Graphics Processing Unit",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Australia?",
+    "expected": "Canberra",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the unit of energy?",
+    "expected": "Joule",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered electricity?",
+    "expected": "Franklin",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a net and spike?",
+    "expected": "Volleyball",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does DNS stand for?",
+    "expected": "Domain Name System",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Russia?",
+    "expected": "Moscow",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the unit of power?",
+    "expected": "Watt",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who wrote Iliad?",
+    "expected": "Homer",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a vault?",
+    "expected": "Gymnastics",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does JSON stand for?",
+    "expected": "JavaScript Object Notation",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which river is longest in the world?",
+    "expected": "Nile",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is atomic number of carbon?",
+    "expected": "6",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "When did WW2 end?",
+    "expected": "1945",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "How many players in basketball team?",
+    "expected": "5",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What protocol is used for web?",
+    "expected": "HTTP",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which desert is largest?",
+    "expected": "Sahara",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is pH of pure water?",
+    "expected": "7",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first emperor of China?",
+    "expected": "Qin Shi Huang",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "How many rings in Olympics logo?",
+    "expected": "5",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does TCP stand for?",
+    "expected": "Transmission Control Protocol",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which continent is smallest?",
+    "expected": "Australia",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is Avogadro number?",
+    "expected": "6.022e23",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first female PM of UK?",
+    "expected": "Thatcher",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses pommel horse?",
+    "expected": "Gymnastics",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does SSH stand for?",
+    "expected": "Secure Shell",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which country has most population?",
+    "expected": "India",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is SI unit of resistance?",
+    "expected": "Ohm",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who started Renaissance?",
+    "expected": "Italy",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses scrum?",
+    "expected": "Rugby",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is IPv4 size?",
+    "expected": "32 bits",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which country has largest area?",
+    "expected": "Russia",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is unit of frequency?",
+    "expected": "Hertz",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered DNA?",
+    "expected": "Watson Crick",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses crease?",
+    "expected": "Cricket",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does FTP stand for?",
+    "expected": "File Transfer Protocol",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which mountain is highest?",
+    "expected": "Everest",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is unit of voltage?",
+    "expected": "Volt",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was Julius Caesar?",
+    "expected": "Roman general",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses tee?",
+    "expected": "Golf",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is HTML5 used for?",
+    "expected": "Web pages",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which ocean is deepest?",
+    "expected": "Pacific",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is speed of light?",
+    "expected": "3e8",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who signed Magna Carta?",
+    "expected": "King John",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses free throw?",
+    "expected": "Basketball",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does CDN stand for?",
+    "expected": "Content Delivery Network",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which country is landlocked in Europe?",
+    "expected": "Hungary",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is SI unit of work?",
+    "expected": "Joule",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was Alexander the Great?",
+    "expected": "King",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses penalty kick?",
+    "expected": "Football",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is RAM volatile?",
+    "expected": "Yes",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which river flows through London?",
+    "expected": "Thames",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is unit of density?",
+    "expected": "kg/m3",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who built Taj Mahal?",
+    "expected": "Shah Jahan",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses rings?",
+    "expected": "Gymnastics",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is Linux?",
+    "expected": "Operating system",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which lake is largest freshwater?",
+    "expected": "Superior",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is unit of charge?",
+    "expected": "Coulomb",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was Genghis Khan?",
+    "expected": "Mongol ruler",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses relay?",
+    "expected": "Athletics",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is cloud computing?",
+    "expected": "Remote computing",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which country borders USA north?",
+    "expected": "Canada",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is SI unit of speed?",
+    "expected": "m/s",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first Indian PM?",
+    "expected": "Nehru",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses serve?",
+    "expected": "Tennis",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is database?",
+    "expected": "Data storage",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which country has Andes mountains?",
+    "expected": "Chile",
+    "metadata": { "difficulty": "hard", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is Planck constant symbol?",
+    "expected": "h",
+    "metadata": { "difficulty": "hard", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was last Mughal emperor?",
+    "expected": "Bahadur Shah Zafar",
+    "metadata": { "difficulty": "hard", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses decathlon?",
+    "expected": "Athletics",
+    "metadata": { "difficulty": "hard", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is Big O notation?",
+    "expected": "Complexity",
+    "metadata": { "difficulty": "hard", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which country has the longest coastline?",
+    "expected": "Canada",
+    "metadata": { "difficulty": "hard", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the deepest ocean trench?",
+    "expected": "Mariana Trench",
+    "metadata": { "difficulty": "hard", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which river crosses the most countries?",
+    "expected": "Danube",
+    "metadata": { "difficulty": "hard", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Kazakhstan?",
+    "expected": "Astana",
+    "metadata": { "difficulty": "hard", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which country has three capitals?",
+    "expected": "South Africa",
+    "metadata": { "difficulty": "hard", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which element has atomic number 26?",
+    "expected": "Iron",
+    "metadata": { "difficulty": "hard", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What particle has no charge?",
+    "expected": "Neutron",
+    "metadata": { "difficulty": "hard", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is Schrödinger equation related to?",
+    "expected": "Quantum mechanics",
+    "metadata": { "difficulty": "hard", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is SI unit of capacitance?",
+    "expected": "Farad",
+    "metadata": { "difficulty": "hard", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which gas is most abundant in atmosphere?",
+    "expected": "Nitrogen",
+    "metadata": { "difficulty": "hard", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first Holy Roman Emperor?",
+    "expected": "Charlemagne",
+    "metadata": { "difficulty": "hard", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which war ended in 1918?",
+    "expected": "World War I",
+    "metadata": { "difficulty": "hard", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who wrote The Republic?",
+    "expected": "Plato",
+    "metadata": { "difficulty": "hard", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which empire built Machu Picchu?",
+    "expected": "Inca",
+    "metadata": { "difficulty": "hard", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first female ruler of England?",
+    "expected": "Mary I",
+    "metadata": { "difficulty": "hard", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses a velodrome?",
+    "expected": "Cycling",
+    "metadata": { "difficulty": "hard", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses a pommel horse?",
+    "expected": "Gymnastics",
+    "metadata": { "difficulty": "hard", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses a luge?",
+    "expected": "Luge",
+    "metadata": { "difficulty": "hard", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What sport uses a discus?",
+    "expected": "Athletics",
+    "metadata": { "difficulty": "hard", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses sabre?",
+    "expected": "Fencing",
+    "metadata": { "difficulty": "hard", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is REST architecture?",
+    "expected": "Web service",
+    "metadata": { "difficulty": "hard", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is kernel in OS?",
+    "expected": "Core component",
+    "metadata": { "difficulty": "hard", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is NoSQL?",
+    "expected": "Non relational",
+    "metadata": { "difficulty": "hard", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is hashing used for?",
+    "expected": "Data mapping",
+    "metadata": { "difficulty": "hard", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is polymorphism?",
+    "expected": "OOP concept",
+    "metadata": { "difficulty": "hard", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "Which country borders both China and Russia?",
+    "expected": "Mongolia",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sea separates Europe and Africa?",
+    "expected": "Mediterranean",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which country has most volcanoes?",
+    "expected": "Indonesia",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which continent has most countries?",
+    "expected": "Africa",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which river flows through Paris?",
+    "expected": "Seine",
+    "metadata": { "difficulty": "medium", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is unit of inductance?",
+    "expected": "Henry",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is formula of methane?",
+    "expected": "CH4",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is SI unit of pressure?",
+    "expected": "Pascal",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is atomic number of oxygen?",
+    "expected": "8",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is unit of acceleration?",
+    "expected": "m/s2",
+    "metadata": { "difficulty": "medium", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was founder of Buddhism?",
+    "expected": "Buddha",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who built Great Wall?",
+    "expected": "Chinese",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first US president after independence?",
+    "expected": "Washington",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered America in 1492?",
+    "expected": "Columbus",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who led French Revolution?",
+    "expected": "Robespierre",
+    "metadata": { "difficulty": "medium", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses crease?",
+    "expected": "Cricket",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses puck?",
+    "expected": "Hockey",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses net and serve?",
+    "expected": "Tennis",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses rings?",
+    "expected": "Gymnastics",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses sprint relay?",
+    "expected": "Athletics",
+    "metadata": { "difficulty": "medium", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is API used for?",
+    "expected": "Communication",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is database schema?",
+    "expected": "Structure",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is compiler?",
+    "expected": "Translator",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is encryption?",
+    "expected": "Data security",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is recursion?",
+    "expected": "Self call",
+    "metadata": { "difficulty": "medium", "category": "technology" }
+  },
+
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Norway?",
+    "expected": "Oslo",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Sweden?",
+    "expected": "Stockholm",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Finland?",
+    "expected": "Helsinki",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Greece?",
+    "expected": "Athens",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Portugal?",
+    "expected": "Lisbon",
+    "metadata": { "difficulty": "easy", "category": "geography" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is chemical symbol for silver?",
+    "expected": "Ag",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is chemical symbol for iron?",
+    "expected": "Fe",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is chemical symbol for sodium?",
+    "expected": "Na",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is chemical symbol for potassium?",
+    "expected": "K",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is chemical symbol for calcium?",
+    "expected": "Ca",
+    "metadata": { "difficulty": "easy", "category": "science" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first President of India?",
+    "expected": "Rajendra Prasad",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was first man in space?",
+    "expected": "Gagarin",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered India route?",
+    "expected": "Vasco da Gama",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who invented airplane?",
+    "expected": "Wright brothers",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who wrote Ramayana?",
+    "expected": "Valmiki",
+    "metadata": { "difficulty": "easy", "category": "history" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses goalpost?",
+    "expected": "Football",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses bat?",
+    "expected": "Baseball",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses helmet?",
+    "expected": "Cricket",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses racket?",
+    "expected": "Badminton",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which sport uses net?",
+    "expected": "Volleyball",
+    "metadata": { "difficulty": "easy", "category": "sports" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is full form of CPU?",
+    "expected": "Central Processing Unit",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is full form of GPU?",
+    "expected": "Graphics Processing Unit",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is full form of RAM?",
+    "expected": "Random Access Memory",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is full form of ROM?",
+    "expected": "Read Only Memory",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is full form of USB?",
+    "expected": "Universal Serial Bus",
+    "metadata": { "difficulty": "easy", "category": "technology" }
+  }
+]

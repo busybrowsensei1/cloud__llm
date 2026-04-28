@@ -1,0 +1,5199 @@
+{
+  "provider": "ollama",
+  "model_name": "llama3",
+  "total_tests": 347,
+  "average_score": 0.7824207492795389,
+  "cached_results": 347,
+  "fresh_results": 0,
+  "categories": {
+    "factual": {
+      "count": 197,
+      "avg_score": 0.7563451776649747
+    },
+    "reasoning": {
+      "count": 50,
+      "avg_score": 0.68
+    },
+    "code": {
+      "count": 50,
+      "avg_score": 0.97
+    },
+    "summary": {
+      "count": 50,
+      "avg_score": 0.8
+    }
+  },
+  "results": [
+    {
+      "benchmark_id": 992,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of France?",
+      "expected": "Paris",
+      "response": "Paris",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 993,
+      "benchmark_type": "factual",
+      "prompt": "What planet is known as the Red Planet?",
+      "expected": "Mars",
+      "response": "Mars",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 994,
+      "benchmark_type": "factual",
+      "prompt": "Who discovered gravity?",
+      "expected": "Newton",
+      "response": "Galileo",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 995,
+      "benchmark_type": "factual",
+      "prompt": "What is the largest ocean?",
+      "expected": "Pacific",
+      "response": "Pacific",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 996,
+      "benchmark_type": "factual",
+      "prompt": "Who was the first US president?",
+      "expected": "Washington",
+      "response": "Washington",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 997,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses a bat and ball?",
+      "expected": "Cricket",
+      "response": "Baseball",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 998,
+      "benchmark_type": "factual",
+      "prompt": "What does CPU stand for?",
+      "expected": "Central Processing Unit",
+      "response": "Central",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 999,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "response": "Tokyo",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1000,
+      "benchmark_type": "factual",
+      "prompt": "What gas do plants use?",
+      "expected": "Carbon dioxide",
+      "response": "CO2",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1001,
+      "benchmark_type": "factual",
+      "prompt": "Who wrote Hamlet?",
+      "expected": "Shakespeare",
+      "response": "William",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1002,
+      "benchmark_type": "factual",
+      "prompt": "How many players in a soccer team?",
+      "expected": "11",
+      "response": "11",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1003,
+      "benchmark_type": "factual",
+      "prompt": "What is RAM?",
+      "expected": "Random Access Memory",
+      "response": "Memory",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1004,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Italy?",
+      "expected": "Rome",
+      "response": "Rome",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1005,
+      "benchmark_type": "factual",
+      "prompt": "What is H2O?",
+      "expected": "Water",
+      "response": "Water",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1006,
+      "benchmark_type": "factual",
+      "prompt": "Who discovered America?",
+      "expected": "Columbus",
+      "response": "Columbus",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1007,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a racket?",
+      "expected": "Tennis",
+      "response": "Tennis",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1008,
+      "benchmark_type": "factual",
+      "prompt": "What does HTML stand for?",
+      "expected": "HyperText Markup Language",
+      "response": "HyperText",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1009,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Germany?",
+      "expected": "Berlin",
+      "response": "Berlin",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1010,
+      "benchmark_type": "factual",
+      "prompt": "What organ pumps blood?",
+      "expected": "Heart",
+      "response": "Heart",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1011,
+      "benchmark_type": "factual",
+      "prompt": "Who was the first man on Moon?",
+      "expected": "Armstrong",
+      "response": "Neil Armstrong",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1012,
+      "benchmark_type": "factual",
+      "prompt": "Which sport is played at Wimbledon?",
+      "expected": "Tennis",
+      "response": "Tennis",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1013,
+      "benchmark_type": "factual",
+      "prompt": "What does AI stand for?",
+      "expected": "Artificial Intelligence",
+      "response": "Artificial Intelligence",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1014,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Canada?",
+      "expected": "Ottawa",
+      "response": "Ottawa",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1015,
+      "benchmark_type": "factual",
+      "prompt": "What gas do humans breathe?",
+      "expected": "Oxygen",
+      "response": "Oxygen",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1016,
+      "benchmark_type": "factual",
+      "prompt": "Who led India independence?",
+      "expected": "Gandhi",
+      "response": "Mahatma Gandhi",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1017,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a shuttlecock?",
+      "expected": "Badminton",
+      "response": "Badminton",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1018,
+      "benchmark_type": "factual",
+      "prompt": "What does URL stand for?",
+      "expected": "Uniform Resource Locator",
+      "response": "Uniform",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1019,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of India?",
+      "expected": "New Delhi",
+      "response": "New Delhi",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1020,
+      "benchmark_type": "factual",
+      "prompt": "What is NaCl?",
+      "expected": "Salt",
+      "response": "Sodium Chloride",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1021,
+      "benchmark_type": "factual",
+      "prompt": "Who built pyramids?",
+      "expected": "Egyptians",
+      "response": "Egyptians",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1022,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a puck?",
+      "expected": "Hockey",
+      "response": "Hockey",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1023,
+      "benchmark_type": "factual",
+      "prompt": "What does API stand for?",
+      "expected": "Application Programming Interface",
+      "response": "Application",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1024,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Spain?",
+      "expected": "Madrid",
+      "response": "Madrid",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1025,
+      "benchmark_type": "factual",
+      "prompt": "What is the unit of temperature?",
+      "expected": "Celsius",
+      "response": "Celsius",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1026,
+      "benchmark_type": "factual",
+      "prompt": "Who painted Mona Lisa?",
+      "expected": "Da Vinci",
+      "response": "Leonardo da Vinci",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1027,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a hoop?",
+      "expected": "Basketball",
+      "response": "Basketball",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1028,
+      "benchmark_type": "factual",
+      "prompt": "What does OS stand for?",
+      "expected": "Operating System",
+      "response": "Operating",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1029,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Egypt?",
+      "expected": "Cairo",
+      "response": "Cairo",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1030,
+      "benchmark_type": "factual",
+      "prompt": "What is the unit of force?",
+      "expected": "Newton",
+      "response": "Newton (N)",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1031,
+      "benchmark_type": "factual",
+      "prompt": "Who invented telephone?",
+      "expected": "Bell",
+      "response": "Alexander Graham Bell",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1032,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a club?",
+      "expected": "Golf",
+      "response": "Golf",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1033,
+      "benchmark_type": "factual",
+      "prompt": "What does LAN stand for?",
+      "expected": "Local Area Network",
+      "response": "Local Area Network",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1034,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of China?",
+      "expected": "Beijing",
+      "response": "Beijing",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1035,
+      "benchmark_type": "factual",
+      "prompt": "What is HCl commonly called?",
+      "expected": "Hydrochloric acid",
+      "response": "Hydrochloric acid",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1036,
+      "benchmark_type": "factual",
+      "prompt": "Who discovered penicillin?",
+      "expected": "Fleming",
+      "response": "Alexander Fleming",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1037,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses skis?",
+      "expected": "Skiing",
+      "response": "Alpine skiing",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1038,
+      "benchmark_type": "factual",
+      "prompt": "What does SQL stand for?",
+      "expected": "Structured Query Language",
+      "response": "Structured",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1039,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Brazil?",
+      "expected": "Brasilia",
+      "response": "Brasília",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1040,
+      "benchmark_type": "factual",
+      "prompt": "What gas is essential for combustion?",
+      "expected": "Oxygen",
+      "response": "Oxygen",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1041,
+      "benchmark_type": "factual",
+      "prompt": "Who was Napoleon?",
+      "expected": "Emperor",
+      "response": "French Emperor",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1042,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses gloves and ring?",
+      "expected": "Boxing",
+      "response": "Boxing",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1043,
+      "benchmark_type": "factual",
+      "prompt": "What does GPU stand for?",
+      "expected": "Graphics Processing Unit",
+      "response": "Graphics Processing Unit",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1044,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Australia?",
+      "expected": "Canberra",
+      "response": "Canberra",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1045,
+      "benchmark_type": "factual",
+      "prompt": "What is the unit of energy?",
+      "expected": "Joule",
+      "response": "Joule",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1046,
+      "benchmark_type": "factual",
+      "prompt": "Who discovered electricity?",
+      "expected": "Franklin",
+      "response": "Alessandro Volta",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1047,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a net and spike?",
+      "expected": "Volleyball",
+      "response": "Volleyball",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1048,
+      "benchmark_type": "factual",
+      "prompt": "What does DNS stand for?",
+      "expected": "Domain Name System",
+      "response": "Domain Name System",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1049,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Russia?",
+      "expected": "Moscow",
+      "response": "Moscow",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1050,
+      "benchmark_type": "factual",
+      "prompt": "What is the unit of power?",
+      "expected": "Watt",
+      "response": "Watt",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1051,
+      "benchmark_type": "factual",
+      "prompt": "Who wrote Iliad?",
+      "expected": "Homer",
+      "response": "Homer",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1052,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a vault?",
+      "expected": "Gymnastics",
+      "response": "Gymnastics",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1053,
+      "benchmark_type": "factual",
+      "prompt": "What does JSON stand for?",
+      "expected": "JavaScript Object Notation",
+      "response": "JavaScript Object Notation",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1054,
+      "benchmark_type": "factual",
+      "prompt": "Which river is longest in the world?",
+      "expected": "Nile",
+      "response": "Nile",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1055,
+      "benchmark_type": "factual",
+      "prompt": "What is atomic number of carbon?",
+      "expected": "6",
+      "response": "6",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1056,
+      "benchmark_type": "factual",
+      "prompt": "When did WW2 end?",
+      "expected": "1945",
+      "response": "September 1945",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1057,
+      "benchmark_type": "factual",
+      "prompt": "How many players in basketball team?",
+      "expected": "5",
+      "response": "5",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1058,
+      "benchmark_type": "factual",
+      "prompt": "What protocol is used for web?",
+      "expected": "HTTP",
+      "response": "HTTP",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1059,
+      "benchmark_type": "factual",
+      "prompt": "Which desert is largest?",
+      "expected": "Sahara",
+      "response": "Antarctic",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1060,
+      "benchmark_type": "factual",
+      "prompt": "What is pH of pure water?",
+      "expected": "7",
+      "response": "7",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1061,
+      "benchmark_type": "factual",
+      "prompt": "Who was first emperor of China?",
+      "expected": "Qin Shi Huang",
+      "response": "Qin",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1062,
+      "benchmark_type": "factual",
+      "prompt": "How many rings in Olympics logo?",
+      "expected": "5",
+      "response": "Five",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1063,
+      "benchmark_type": "factual",
+      "prompt": "What does TCP stand for?",
+      "expected": "Transmission Control Protocol",
+      "response": "Transmission",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1064,
+      "benchmark_type": "factual",
+      "prompt": "Which continent is smallest?",
+      "expected": "Australia",
+      "response": "Australia",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1065,
+      "benchmark_type": "factual",
+      "prompt": "What is Avogadro number?",
+      "expected": "6.022e23",
+      "response": "6.022 x 10^23",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1066,
+      "benchmark_type": "factual",
+      "prompt": "Who was first female PM of UK?",
+      "expected": "Thatcher",
+      "response": "Margaret Thatcher",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1067,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses pommel horse?",
+      "expected": "Gymnastics",
+      "response": "Gymnastics",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1068,
+      "benchmark_type": "factual",
+      "prompt": "What does SSH stand for?",
+      "expected": "Secure Shell",
+      "response": "Secure Shell",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1069,
+      "benchmark_type": "factual",
+      "prompt": "Which country has most population?",
+      "expected": "India",
+      "response": "China",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1070,
+      "benchmark_type": "factual",
+      "prompt": "What is SI unit of resistance?",
+      "expected": "Ohm",
+      "response": "Ohm",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1071,
+      "benchmark_type": "factual",
+      "prompt": "Who started Renaissance?",
+      "expected": "Italy",
+      "response": "Italy",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1072,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses scrum?",
+      "expected": "Rugby",
+      "response": "Rugby",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1073,
+      "benchmark_type": "factual",
+      "prompt": "What is IPv4 size?",
+      "expected": "32 bits",
+      "response": "32 bits",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1074,
+      "benchmark_type": "factual",
+      "prompt": "Which country has largest area?",
+      "expected": "Russia",
+      "response": "Russia",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1075,
+      "benchmark_type": "factual",
+      "prompt": "What is unit of frequency?",
+      "expected": "Hertz",
+      "response": "Hertz (Hz)",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1076,
+      "benchmark_type": "factual",
+      "prompt": "Who discovered DNA?",
+      "expected": "Watson Crick",
+      "response": "Watson",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1077,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses crease?",
+      "expected": "Cricket",
+      "response": "Cricket",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1078,
+      "benchmark_type": "factual",
+      "prompt": "What does FTP stand for?",
+      "expected": "File Transfer Protocol",
+      "response": "File Transfer Protocol",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1079,
+      "benchmark_type": "factual",
+      "prompt": "Which mountain is highest?",
+      "expected": "Everest",
+      "response": "Everest",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1080,
+      "benchmark_type": "factual",
+      "prompt": "What is unit of voltage?",
+      "expected": "Volt",
+      "response": "Volt",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1081,
+      "benchmark_type": "factual",
+      "prompt": "Who was Julius Caesar?",
+      "expected": "Roman general",
+      "response": "Roman Emperor",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1082,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses tee?",
+      "expected": "Golf",
+      "response": "Golf",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1083,
+      "benchmark_type": "factual",
+      "prompt": "What is HTML5 used for?",
+      "expected": "Web pages",
+      "response": "Web development",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1084,
+      "benchmark_type": "factual",
+      "prompt": "Which ocean is deepest?",
+      "expected": "Pacific",
+      "response": "Pacific",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1085,
+      "benchmark_type": "factual",
+      "prompt": "What is speed of light?",
+      "expected": "3e8",
+      "response": "299,792,458",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1086,
+      "benchmark_type": "factual",
+      "prompt": "Who signed Magna Carta?",
+      "expected": "King John",
+      "response": "King John",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1087,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses free throw?",
+      "expected": "Basketball",
+      "response": "Basketball",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1088,
+      "benchmark_type": "factual",
+      "prompt": "What does CDN stand for?",
+      "expected": "Content Delivery Network",
+      "response": "Content Delivery Network",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1089,
+      "benchmark_type": "factual",
+      "prompt": "Which country is landlocked in Europe?",
+      "expected": "Hungary",
+      "response": "Switzerland",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1090,
+      "benchmark_type": "factual",
+      "prompt": "What is SI unit of work?",
+      "expected": "Joule",
+      "response": "Joule",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1091,
+      "benchmark_type": "factual",
+      "prompt": "Who was Alexander the Great?",
+      "expected": "King",
+      "response": "King of Kings",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1092,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses penalty kick?",
+      "expected": "Football",
+      "response": "Soccer",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1093,
+      "benchmark_type": "factual",
+      "prompt": "What is RAM volatile?",
+      "expected": "Yes",
+      "response": "Unstable",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1094,
+      "benchmark_type": "factual",
+      "prompt": "Which river flows through London?",
+      "expected": "Thames",
+      "response": "Thames",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1095,
+      "benchmark_type": "factual",
+      "prompt": "What is unit of density?",
+      "expected": "kg/m3",
+      "response": "Mass/Volume",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1096,
+      "benchmark_type": "factual",
+      "prompt": "Who built Taj Mahal?",
+      "expected": "Shah Jahan",
+      "response": "Mughals",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1097,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses rings?",
+      "expected": "Gymnastics",
+      "response": "Gymnastics",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1098,
+      "benchmark_type": "factual",
+      "prompt": "What is Linux?",
+      "expected": "Operating system",
+      "response": "Open-source Operating System",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1099,
+      "benchmark_type": "factual",
+      "prompt": "Which lake is largest freshwater?",
+      "expected": "Superior",
+      "response": "Lake Baikal",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1100,
+      "benchmark_type": "factual",
+      "prompt": "What is unit of charge?",
+      "expected": "Coulomb",
+      "response": "Coulomb",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1101,
+      "benchmark_type": "factual",
+      "prompt": "Who was Genghis Khan?",
+      "expected": "Mongol ruler",
+      "response": "Mongol Emperor",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1102,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses relay?",
+      "expected": "Athletics",
+      "response": "Trackandfield",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1103,
+      "benchmark_type": "factual",
+      "prompt": "What is cloud computing?",
+      "expected": "Remote computing",
+      "response": "On-demand infrastructure.",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1104,
+      "benchmark_type": "factual",
+      "prompt": "Which country borders USA north?",
+      "expected": "Canada",
+      "response": "Canada",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1105,
+      "benchmark_type": "factual",
+      "prompt": "What is SI unit of speed?",
+      "expected": "m/s",
+      "response": "Meter per second",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1106,
+      "benchmark_type": "factual",
+      "prompt": "Who was first Indian PM?",
+      "expected": "Nehru",
+      "response": "Jawaharlal Nehru",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1107,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses serve?",
+      "expected": "Tennis",
+      "response": "Tennis",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1108,
+      "benchmark_type": "factual",
+      "prompt": "What is database?",
+      "expected": "Data storage",
+      "response": "Storage",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1109,
+      "benchmark_type": "factual",
+      "prompt": "Which country has Andes mountains?",
+      "expected": "Chile",
+      "response": "South America",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1110,
+      "benchmark_type": "factual",
+      "prompt": "What is Planck constant symbol?",
+      "expected": "h",
+      "response": "h",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1111,
+      "benchmark_type": "factual",
+      "prompt": "Who was last Mughal emperor?",
+      "expected": "Bahadur Shah Zafar",
+      "response": "Bahadur Shah II",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1112,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses decathlon?",
+      "expected": "Athletics",
+      "response": "Track and Field",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1113,
+      "benchmark_type": "factual",
+      "prompt": "What is Big O notation?",
+      "expected": "Complexity",
+      "response": "Asymptotic Complexity",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1114,
+      "benchmark_type": "factual",
+      "prompt": "Which country has the longest coastline?",
+      "expected": "Canada",
+      "response": "Canada",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1115,
+      "benchmark_type": "factual",
+      "prompt": "What is the deepest ocean trench?",
+      "expected": "Mariana Trench",
+      "response": "Mariana",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1116,
+      "benchmark_type": "factual",
+      "prompt": "Which river crosses the most countries?",
+      "expected": "Danube",
+      "response": "Ural",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1117,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Kazakhstan?",
+      "expected": "Astana",
+      "response": "Astana",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1118,
+      "benchmark_type": "factual",
+      "prompt": "Which country has three capitals?",
+      "expected": "South Africa",
+      "response": "Fiji",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1119,
+      "benchmark_type": "factual",
+      "prompt": "Which element has atomic number 26?",
+      "expected": "Iron",
+      "response": "Iron.",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1120,
+      "benchmark_type": "factual",
+      "prompt": "What particle has no charge?",
+      "expected": "Neutron",
+      "response": "Photon",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1121,
+      "benchmark_type": "factual",
+      "prompt": "What is Schrödinger equation related to?",
+      "expected": "Quantum mechanics",
+      "response": "Quantum Mechanics",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1122,
+      "benchmark_type": "factual",
+      "prompt": "What is SI unit of capacitance?",
+      "expected": "Farad",
+      "response": "Farad",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1123,
+      "benchmark_type": "factual",
+      "prompt": "Which gas is most abundant in atmosphere?",
+      "expected": "Nitrogen",
+      "response": "Nitrogen",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1124,
+      "benchmark_type": "factual",
+      "prompt": "Who was first Holy Roman Emperor?",
+      "expected": "Charlemagne",
+      "response": "Charlemagne",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1125,
+      "benchmark_type": "factual",
+      "prompt": "Which war ended in 1918?",
+      "expected": "World War I",
+      "response": "World War I",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1126,
+      "benchmark_type": "factual",
+      "prompt": "Who wrote The Republic?",
+      "expected": "Plato",
+      "response": "Plato",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1127,
+      "benchmark_type": "factual",
+      "prompt": "Which empire built Machu Picchu?",
+      "expected": "Inca",
+      "response": "Inca",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1128,
+      "benchmark_type": "factual",
+      "prompt": "Who was first female ruler of England?",
+      "expected": "Mary I",
+      "response": "Mary",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1129,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses a velodrome?",
+      "expected": "Cycling",
+      "response": "Cycling",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1130,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses a pommel horse?",
+      "expected": "Gymnastics",
+      "response": "Gymnastics",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1131,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses a luge?",
+      "expected": "Luge",
+      "response": "Bobsled",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1132,
+      "benchmark_type": "factual",
+      "prompt": "What sport uses a discus?",
+      "expected": "Athletics",
+      "response": "Track",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1133,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses sabre?",
+      "expected": "Fencing",
+      "response": "Fencing",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1134,
+      "benchmark_type": "factual",
+      "prompt": "What is REST architecture?",
+      "expected": "Web service",
+      "response": "Resource-based",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1135,
+      "benchmark_type": "factual",
+      "prompt": "What is kernel in OS?",
+      "expected": "Core component",
+      "response": "Core executable.",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1136,
+      "benchmark_type": "factual",
+      "prompt": "What is NoSQL?",
+      "expected": "Non relational",
+      "response": "Schema-less",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1137,
+      "benchmark_type": "factual",
+      "prompt": "What is hashing used for?",
+      "expected": "Data mapping",
+      "response": "Data integrity",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1138,
+      "benchmark_type": "factual",
+      "prompt": "What is polymorphism?",
+      "expected": "OOP concept",
+      "response": "Object-oriented programming feature.",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1139,
+      "benchmark_type": "factual",
+      "prompt": "Which country borders both China and Russia?",
+      "expected": "Mongolia",
+      "response": "Mongolia",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1140,
+      "benchmark_type": "factual",
+      "prompt": "Which sea separates Europe and Africa?",
+      "expected": "Mediterranean",
+      "response": "Mediterranean",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1141,
+      "benchmark_type": "factual",
+      "prompt": "Which country has most volcanoes?",
+      "expected": "Indonesia",
+      "response": "Indonesia",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1142,
+      "benchmark_type": "factual",
+      "prompt": "Which continent has most countries?",
+      "expected": "Africa",
+      "response": "Africa",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1143,
+      "benchmark_type": "factual",
+      "prompt": "Which river flows through Paris?",
+      "expected": "Seine",
+      "response": "Seine",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1144,
+      "benchmark_type": "factual",
+      "prompt": "What is unit of inductance?",
+      "expected": "Henry",
+      "response": "Henry (H)",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1145,
+      "benchmark_type": "factual",
+      "prompt": "What is formula of methane?",
+      "expected": "CH4",
+      "response": "CH4",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1146,
+      "benchmark_type": "factual",
+      "prompt": "What is SI unit of pressure?",
+      "expected": "Pascal",
+      "response": "Pascal (Pa)",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1147,
+      "benchmark_type": "factual",
+      "prompt": "What is atomic number of oxygen?",
+      "expected": "8",
+      "response": "8",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1148,
+      "benchmark_type": "factual",
+      "prompt": "What is unit of acceleration?",
+      "expected": "m/s2",
+      "response": "meters per second squared (m/s²)",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1149,
+      "benchmark_type": "factual",
+      "prompt": "Who was founder of Buddhism?",
+      "expected": "Buddha",
+      "response": "Siddhartha",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1150,
+      "benchmark_type": "factual",
+      "prompt": "Who built Great Wall?",
+      "expected": "Chinese",
+      "response": "Qin",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1151,
+      "benchmark_type": "factual",
+      "prompt": "Who was first US president after independence?",
+      "expected": "Washington",
+      "response": "Washington",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1152,
+      "benchmark_type": "factual",
+      "prompt": "Who discovered America in 1492?",
+      "expected": "Columbus",
+      "response": "Columbus",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1153,
+      "benchmark_type": "factual",
+      "prompt": "Who led French Revolution?",
+      "expected": "Robespierre",
+      "response": "Robespierre",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1154,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses crease?",
+      "expected": "Cricket",
+      "response": "Cricket",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1155,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses puck?",
+      "expected": "Hockey",
+      "response": "Hockey",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1156,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses net and serve?",
+      "expected": "Tennis",
+      "response": "Volleyball",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1157,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses rings?",
+      "expected": "Gymnastics",
+      "response": "Gymnastics",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1158,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses sprint relay?",
+      "expected": "Athletics",
+      "response": "Track",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1159,
+      "benchmark_type": "factual",
+      "prompt": "What is API used for?",
+      "expected": "Communication",
+      "response": "Integration",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1160,
+      "benchmark_type": "factual",
+      "prompt": "What is database schema?",
+      "expected": "Structure",
+      "response": "Data structure.",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1161,
+      "benchmark_type": "factual",
+      "prompt": "What is compiler?",
+      "expected": "Translator",
+      "response": "Translator",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1162,
+      "benchmark_type": "factual",
+      "prompt": "What is encryption?",
+      "expected": "Data security",
+      "response": "Secure communication.",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1163,
+      "benchmark_type": "factual",
+      "prompt": "What is recursion?",
+      "expected": "Self call",
+      "response": "Function calling itself.",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1164,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Norway?",
+      "expected": "Oslo",
+      "response": "Oslo",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1165,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Sweden?",
+      "expected": "Stockholm",
+      "response": "Stockholm",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1166,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Finland?",
+      "expected": "Helsinki",
+      "response": "Helsinki",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1167,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Greece?",
+      "expected": "Athens",
+      "response": "Athens",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1168,
+      "benchmark_type": "factual",
+      "prompt": "What is the capital of Portugal?",
+      "expected": "Lisbon",
+      "response": "Lisbon",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1169,
+      "benchmark_type": "factual",
+      "prompt": "What is chemical symbol for silver?",
+      "expected": "Ag",
+      "response": "Ag",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1170,
+      "benchmark_type": "factual",
+      "prompt": "What is chemical symbol for iron?",
+      "expected": "Fe",
+      "response": "Fe",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1171,
+      "benchmark_type": "factual",
+      "prompt": "What is chemical symbol for sodium?",
+      "expected": "Na",
+      "response": "Na",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1172,
+      "benchmark_type": "factual",
+      "prompt": "What is chemical symbol for potassium?",
+      "expected": "K",
+      "response": "K",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1173,
+      "benchmark_type": "factual",
+      "prompt": "What is chemical symbol for calcium?",
+      "expected": "Ca",
+      "response": "Ca",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1174,
+      "benchmark_type": "factual",
+      "prompt": "Who was first President of India?",
+      "expected": "Rajendra Prasad",
+      "response": "Dr. Rajendra Prasad",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1175,
+      "benchmark_type": "factual",
+      "prompt": "Who was first man in space?",
+      "expected": "Gagarin",
+      "response": "Yuri Gagarin",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1176,
+      "benchmark_type": "factual",
+      "prompt": "Who discovered India route?",
+      "expected": "Vasco da Gama",
+      "response": "Vasco da Gama",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1177,
+      "benchmark_type": "factual",
+      "prompt": "Who invented airplane?",
+      "expected": "Wright brothers",
+      "response": "Wright brothers",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1178,
+      "benchmark_type": "factual",
+      "prompt": "Who wrote Ramayana?",
+      "expected": "Valmiki",
+      "response": "Valmiki",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1179,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses goalpost?",
+      "expected": "Football",
+      "response": "American Football",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1180,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses bat?",
+      "expected": "Baseball",
+      "response": "Baseball",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1181,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses helmet?",
+      "expected": "Cricket",
+      "response": "Football",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1182,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses racket?",
+      "expected": "Badminton",
+      "response": "Tennis",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1183,
+      "benchmark_type": "factual",
+      "prompt": "Which sport uses net?",
+      "expected": "Volleyball",
+      "response": "Badminton",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1184,
+      "benchmark_type": "factual",
+      "prompt": "What is full form of CPU?",
+      "expected": "Central Processing Unit",
+      "response": "Central Processing Unit",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1185,
+      "benchmark_type": "factual",
+      "prompt": "What is full form of GPU?",
+      "expected": "Graphics Processing Unit",
+      "response": "Graphics Processing Unit",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1186,
+      "benchmark_type": "factual",
+      "prompt": "What is full form of RAM?",
+      "expected": "Random Access Memory",
+      "response": "Random Access Memory",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1187,
+      "benchmark_type": "factual",
+      "prompt": "What is full form of ROM?",
+      "expected": "Read Only Memory",
+      "response": "Read-Only Memory",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1188,
+      "benchmark_type": "factual",
+      "prompt": "What is full form of USB?",
+      "expected": "Universal Serial Bus",
+      "response": "Universal Serial Bus",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1189,
+      "benchmark_type": "reasoning",
+      "prompt": "If a train travels 60 km in 1 hour, how far will it travel in 4 hours?",
+      "expected": "240",
+      "response": "240 km",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1190,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 15 + 27?",
+      "expected": "42",
+      "response": "42",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1191,
+      "benchmark_type": "reasoning",
+      "prompt": "If you have 10 apples and eat 3, how many remain?",
+      "expected": "7",
+      "response": "7",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1192,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 9 multiplied by 6?",
+      "expected": "54",
+      "response": "54",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1193,
+      "benchmark_type": "reasoning",
+      "prompt": "If a book costs 50 and you pay 100, how much change do you get?",
+      "expected": "50",
+      "response": "$50",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1194,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 100 divided by 4?",
+      "expected": "25",
+      "response": "25",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1195,
+      "benchmark_type": "reasoning",
+      "prompt": "If a rectangle has length 5 and width 2, what is its area?",
+      "expected": "10",
+      "response": "10",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1196,
+      "benchmark_type": "reasoning",
+      "prompt": "What is the next number: 2, 4, 6, 8, ?",
+      "expected": "10",
+      "response": "10",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1197,
+      "benchmark_type": "reasoning",
+      "prompt": "If you buy 3 items each costing 20, what is total cost?",
+      "expected": "60",
+      "response": "60",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1198,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 7 squared?",
+      "expected": "49",
+      "response": "49",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1199,
+      "benchmark_type": "reasoning",
+      "prompt": "If a car travels 30 km in 1 hour, how far in 2 hours?",
+      "expected": "60",
+      "response": "60 km",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1200,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 50 minus 18?",
+      "expected": "32",
+      "response": "32",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1201,
+      "benchmark_type": "reasoning",
+      "prompt": "If you have 8 candies and give away 2, how many left?",
+      "expected": "6",
+      "response": "6",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1202,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 12 multiplied by 3?",
+      "expected": "36",
+      "response": "36",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1203,
+      "benchmark_type": "reasoning",
+      "prompt": "If a box has 5 rows of 4 items each, how many items?",
+      "expected": "20",
+      "response": "20",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1204,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 81 divided by 9?",
+      "expected": "9",
+      "response": "9",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1205,
+      "benchmark_type": "reasoning",
+      "prompt": "If a triangle has base 4 and height 3, what is its area?",
+      "expected": "6",
+      "response": "12",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1206,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 11 + 19?",
+      "expected": "30",
+      "response": "30",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1207,
+      "benchmark_type": "reasoning",
+      "prompt": "If you double 14, what do you get?",
+      "expected": "28",
+      "response": "28",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1208,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 6 cubed?",
+      "expected": "216",
+      "response": "216",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1209,
+      "benchmark_type": "reasoning",
+      "prompt": "If a train travels 90 km in 1.5 hours, what is its speed?",
+      "expected": "60",
+      "response": "60 km/hr",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1210,
+      "benchmark_type": "reasoning",
+      "prompt": "A number increased by 20 is 50. What is the number?",
+      "expected": "30",
+      "response": "25",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1211,
+      "benchmark_type": "reasoning",
+      "prompt": "If 3 pencils cost 15, what is cost of 7 pencils?",
+      "expected": "35",
+      "response": "105",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1212,
+      "benchmark_type": "reasoning",
+      "prompt": "What is the next number: 3, 9, 27, 81, ?",
+      "expected": "243",
+      "response": "243",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1213,
+      "benchmark_type": "reasoning",
+      "prompt": "If a worker earns 200 per day, how much in 15 days?",
+      "expected": "3000",
+      "response": "3000",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1214,
+      "benchmark_type": "reasoning",
+      "prompt": "If x + 5 = 12, what is x?",
+      "expected": "7",
+      "response": "7",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1215,
+      "benchmark_type": "reasoning",
+      "prompt": "A car uses 5 liters for 50 km. How much for 150 km?",
+      "expected": "15",
+      "response": "30",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1216,
+      "benchmark_type": "reasoning",
+      "prompt": "If you invest 100 at 10 percent simple interest for 2 years, total interest?",
+      "expected": "20",
+      "response": "20",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1217,
+      "benchmark_type": "reasoning",
+      "prompt": "What is 2 to the power 5?",
+      "expected": "32",
+      "response": "32",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1218,
+      "benchmark_type": "reasoning",
+      "prompt": "If a number is divisible by 3 and 5, what is smallest such number?",
+      "expected": "15",
+      "response": "15",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1219,
+      "benchmark_type": "reasoning",
+      "prompt": "If perimeter of square is 40, what is side length?",
+      "expected": "10",
+      "response": "8",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1220,
+      "benchmark_type": "reasoning",
+      "prompt": "If 5 machines make 5 items in 5 minutes, how long for 1 machine to make 1 item?",
+      "expected": "5",
+      "response": "25 minutes",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1221,
+      "benchmark_type": "reasoning",
+      "prompt": "What is the sum of first 10 natural numbers?",
+      "expected": "55",
+      "response": "55",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1222,
+      "benchmark_type": "reasoning",
+      "prompt": "If a number is 25 percent of 200, what is it?",
+      "expected": "50",
+      "response": "50",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1223,
+      "benchmark_type": "reasoning",
+      "prompt": "If ratio of boys to girls is 3:2 and total is 50, how many boys?",
+      "expected": "30",
+      "response": "15",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1224,
+      "benchmark_type": "reasoning",
+      "prompt": "What is the next number: 1, 1, 2, 3, 5, ?",
+      "expected": "8",
+      "response": "8",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1225,
+      "benchmark_type": "reasoning",
+      "prompt": "If a train is 100 m long and moves at 10 m/s, how long to pass a pole?",
+      "expected": "10",
+      "response": "20 seconds",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1226,
+      "benchmark_type": "reasoning",
+      "prompt": "If 20 percent of a number is 40, what is number?",
+      "expected": "200",
+      "response": "240",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1227,
+      "benchmark_type": "reasoning",
+      "prompt": "If a rectangle has perimeter 26 and width 5, what is length?",
+      "expected": "8",
+      "response": "11",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1228,
+      "benchmark_type": "reasoning",
+      "prompt": "If a person walks 3 km in 30 minutes, speed in km per hour?",
+      "expected": "6",
+      "response": "9.5",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1229,
+      "benchmark_type": "reasoning",
+      "prompt": "A man walks 10 km north, then 10 km east, then 10 km south. How far from start?",
+      "expected": "10",
+      "response": "20 km",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1230,
+      "benchmark_type": "reasoning",
+      "prompt": "If 5 cats catch 5 mice in 5 minutes, how many cats for 100 mice in 100 minutes?",
+      "expected": "5",
+      "response": "20",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1231,
+      "benchmark_type": "reasoning",
+      "prompt": "Find next number: 2, 6, 7, 21, 22, ?",
+      "expected": "66",
+      "response": "66",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1232,
+      "benchmark_type": "reasoning",
+      "prompt": "If a clock shows 3:15, what is angle between hands?",
+      "expected": "7.5",
+      "response": "75°",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1233,
+      "benchmark_type": "reasoning",
+      "prompt": "If 3 people can do a work in 6 days, how many days for 2 people?",
+      "expected": "9",
+      "response": "18",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1234,
+      "benchmark_type": "reasoning",
+      "prompt": "A number when multiplied by itself and increased by 5 gives 30. What is number?",
+      "expected": "5",
+      "response": "3",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1235,
+      "benchmark_type": "reasoning",
+      "prompt": "If a cube has volume 125, what is side length?",
+      "expected": "5",
+      "response": "5",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1236,
+      "benchmark_type": "reasoning",
+      "prompt": "If a train crosses a bridge in 20 seconds and pole in 10 seconds, ratio of lengths?",
+      "expected": "1",
+      "response": "3:2",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1237,
+      "benchmark_type": "reasoning",
+      "prompt": "What is smallest number divisible by 2,3,4,5,6?",
+      "expected": "60",
+      "response": "60",
+      "score": 1,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1238,
+      "benchmark_type": "reasoning",
+      "prompt": "If sum of two numbers is 20 and product is 96, what is difference?",
+      "expected": "4",
+      "response": "12",
+      "score": 0,
+      "scoring_method": "exact_match",
+      "score_details": {}
+    },
+    {
+      "benchmark_id": 1239,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the sum of two numbers.",
+      "expected": "",
+      "response": "def sum_two_numbers(a, b):\n    return a + b",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "sum_two_numbers",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              2,
+              3
+            ],
+            "expected": 5,
+            "actual": 5,
+            "passed": true
+          },
+          {
+            "input": [
+              10,
+              5
+            ],
+            "expected": 15,
+            "actual": 15,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1240,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the product of two numbers.",
+      "expected": "",
+      "response": "def product(a, b):\n    return a * b",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "product",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              2,
+              3
+            ],
+            "expected": 6,
+            "actual": 6,
+            "passed": true
+          },
+          {
+            "input": [
+              5,
+              5
+            ],
+            "expected": 25,
+            "actual": 25,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1241,
+      "benchmark_type": "code",
+      "prompt": "Write a function to check if a number is even.",
+      "expected": "",
+      "response": "def is_even(n):\n    return n % 2 == 0",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "is_even",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              4
+            ],
+            "expected": true,
+            "actual": true,
+            "passed": true
+          },
+          {
+            "input": [
+              7
+            ],
+            "expected": false,
+            "actual": false,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1242,
+      "benchmark_type": "code",
+      "prompt": "Write a function to find the maximum of two numbers.",
+      "expected": "",
+      "response": "def max_of_two(a, b):\n    if a >= b:\n        return a\n    else:\n        return b",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "max_of_two",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              3,
+              7
+            ],
+            "expected": 7,
+            "actual": 7,
+            "passed": true
+          },
+          {
+            "input": [
+              10,
+              2
+            ],
+            "expected": 10,
+            "actual": 10,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1243,
+      "benchmark_type": "code",
+      "prompt": "Write a function to reverse a string.",
+      "expected": "",
+      "response": "def reverse_string(s):\n    return s[::-1]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "reverse_string",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "abc"
+            ],
+            "expected": "cba",
+            "actual": "cba",
+            "passed": true
+          },
+          {
+            "input": [
+              "hello"
+            ],
+            "expected": "olleh",
+            "actual": "olleh",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1244,
+      "benchmark_type": "code",
+      "prompt": "Write a function to count vowels in a string.",
+      "expected": "",
+      "response": "def count_vowels(s):\n    vowels = 'aeiouAEIOU'\n    return sum(1 for char in s if char in vowels)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "count_vowels",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "hello"
+            ],
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "input": [
+              "xyz"
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1245,
+      "benchmark_type": "code",
+      "prompt": "Write a function to find the length of a list.",
+      "expected": "",
+      "response": "def list_length(lst):\n    return len(lst)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "list_length",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "expected": 3,
+            "actual": 3,
+            "passed": true
+          },
+          {
+            "input": [
+              []
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1246,
+      "benchmark_type": "code",
+      "prompt": "Write a function to check if a string is a palindrome.",
+      "expected": "",
+      "response": "def is_palindrome(s):\n    s = s.replace(' ', '').lower()\n    return s == s[::-1]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "is_palindrome",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "madam"
+            ],
+            "expected": true,
+            "actual": true,
+            "passed": true
+          },
+          {
+            "input": [
+              "hello"
+            ],
+            "expected": false,
+            "actual": false,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1247,
+      "benchmark_type": "code",
+      "prompt": "Write a function to compute the factorial of a non-negative integer.",
+      "expected": "",
+      "response": "def factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n - 1)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "factorial",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              5
+            ],
+            "expected": 120,
+            "actual": 120,
+            "passed": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1248,
+      "benchmark_type": "code",
+      "prompt": "Write a function to compute the nth Fibonacci number where Fibonacci(0)=0 and Fibonacci(1)=1.",
+      "expected": "",
+      "response": "def Fibonacci(n):\n    if n <= 1:\n        return n\n    else:\n        return Fibonacci(n-1) + Fibonacci(n-2)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "Fibonacci",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              7
+            ],
+            "expected": 13,
+            "actual": 13,
+            "passed": true
+          },
+          {
+            "input": [
+              1
+            ],
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1249,
+      "benchmark_type": "code",
+      "prompt": "Write a function to remove duplicate items from a list while preserving order.",
+      "expected": "",
+      "response": "def remove_duplicates(lst):\n    seen = set()\n    result = []\n    for item in lst:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "remove_duplicates",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                2,
+                3,
+                1
+              ]
+            ],
+            "expected": [
+              1,
+              2,
+              3
+            ],
+            "actual": [
+              1,
+              2,
+              3
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                "a",
+                "a",
+                "b"
+              ]
+            ],
+            "expected": [
+              "a",
+              "b"
+            ],
+            "actual": [
+              "a",
+              "b"
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1250,
+      "benchmark_type": "code",
+      "prompt": "Write a function to count how many times a target value appears in a list.",
+      "expected": "",
+      "response": "def count_target(lst, target):\n    return lst.count(target)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "count_target",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                1,
+                1
+              ],
+              1
+            ],
+            "expected": 3,
+            "actual": 3,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                4,
+                5,
+                6
+              ],
+              7
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1251,
+      "benchmark_type": "code",
+      "prompt": "Write a function to flatten a nested list that contains lists nested by one level only.",
+      "expected": "",
+      "response": "def flatten(lst):\n    result = []\n    for item in lst:\n        if isinstance(item, list) and len(item) == 1:\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+      "score": 0,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "flatten",
+        "passed": 0,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3
+                ],
+                []
+              ]
+            ],
+            "expected": [
+              1,
+              2,
+              3
+            ],
+            "actual": [
+              [
+                1,
+                2
+              ],
+              3,
+              []
+            ],
+            "passed": false
+          },
+          {
+            "input": [
+              [
+                [
+                  5
+                ],
+                [
+                  6,
+                  7
+                ]
+              ]
+            ],
+            "expected": [
+              5,
+              6,
+              7
+            ],
+            "actual": [
+              5,
+              [
+                6,
+                7
+              ]
+            ],
+            "passed": false
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1252,
+      "benchmark_type": "code",
+      "prompt": "Write a function to rotate a list to the right by k steps.",
+      "expected": "",
+      "response": "def rotate_right(lst, k):\n    k = k % len(lst)\n    return lst[-k:] + lst[:-k]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "rotate_right",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              1
+            ],
+            "expected": [
+              4,
+              1,
+              2,
+              3
+            ],
+            "actual": [
+              4,
+              1,
+              2,
+              3
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              2
+            ],
+            "expected": [
+              3,
+              4,
+              1,
+              2
+            ],
+            "actual": [
+              3,
+              4,
+              1,
+              2
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1253,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the second largest number in a list of distinct integers.",
+      "expected": "",
+      "response": "def second_largest(nums):\n    if len(nums) < 2:\n        return None\n    nums = sorted(set(nums))\n    return nums[-2] if len(nums) > 1 else None",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "second_largest",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                5,
+                1,
+                9,
+                3
+              ]
+            ],
+            "expected": 5,
+            "actual": 5,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                10,
+                8
+              ]
+            ],
+            "expected": 8,
+            "actual": 8,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1254,
+      "benchmark_type": "code",
+      "prompt": "Write a function to check whether two strings are anagrams ignoring case.",
+      "expected": "",
+      "response": "def are_anagrams(str1, str2):\n    return sorted(str1.lower()) == sorted(str2.lower())",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "are_anagrams",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "Listen",
+              "Silent"
+            ],
+            "expected": true,
+            "actual": true,
+            "passed": true
+          },
+          {
+            "input": [
+              "Hello",
+              "World"
+            ],
+            "expected": false,
+            "actual": false,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1255,
+      "benchmark_type": "code",
+      "prompt": "Write a function to find the intersection of two lists without duplicate values in the output.",
+      "expected": "",
+      "response": "def intersection(lst1, lst2):\n    return list(set(lst1) & set(lst2))",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "intersection",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                2,
+                3
+              ],
+              [
+                2,
+                3,
+                4
+              ]
+            ],
+            "expected": [
+              2,
+              3
+            ],
+            "actual": [
+              2,
+              3
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "expected": [],
+            "actual": [],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1256,
+      "benchmark_type": "code",
+      "prompt": "Write a function to count the number of words in a sentence.",
+      "expected": "",
+      "response": "def count_words(sentence):\n    return len(sentence.split())",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "count_words",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "one two three"
+            ],
+            "expected": 3,
+            "actual": 3,
+            "passed": true
+          },
+          {
+            "input": [
+              "hello"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1257,
+      "benchmark_type": "code",
+      "prompt": "Write a function to compute the greatest common divisor of two positive integers.",
+      "expected": "",
+      "response": "def gcd(a, b):\n    while b != 0:\n        a, b = b, a % b\n    return abs(a)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "gcd",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              54,
+              24
+            ],
+            "expected": 6,
+            "actual": 6,
+            "passed": true
+          },
+          {
+            "input": [
+              7,
+              3
+            ],
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1258,
+      "benchmark_type": "code",
+      "prompt": "Write a function to compute the least common multiple of two positive integers.",
+      "expected": "",
+      "response": "def lcm(a, b):\n    abs_a = abs(a)\n    abs_b = abs(b)\n    common_divisor = min(abs_a, abs_b)\n    while common_divisor % abs_a != 0 or common_divisor % abs_b != 0:\n        common_divisor += 1\n    return common_divisor",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "lcm",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              4,
+              6
+            ],
+            "expected": 12,
+            "actual": 12,
+            "passed": true
+          },
+          {
+            "input": [
+              5,
+              7
+            ],
+            "expected": 35,
+            "actual": 35,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1259,
+      "benchmark_type": "code",
+      "prompt": "Write a function to convert a lowercase string to title case.",
+      "expected": "",
+      "response": "def to_title_case(s):\n    return s.title()",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "to_title_case",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "hello world"
+            ],
+            "expected": "Hello World",
+            "actual": "Hello World",
+            "passed": true
+          },
+          {
+            "input": [
+              "python programming"
+            ],
+            "expected": "Python Programming",
+            "actual": "Python Programming",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1260,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return all even numbers from a list while preserving order.",
+      "expected": "",
+      "response": "def even_numbers(lst):\n    return [num for num in lst if num % 2 == 0]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "even_numbers",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            ],
+            "expected": [
+              2,
+              4,
+              6
+            ],
+            "actual": [
+              2,
+              4,
+              6
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                1,
+                3,
+                5
+              ]
+            ],
+            "expected": [],
+            "actual": [],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1261,
+      "benchmark_type": "code",
+      "prompt": "Write a function to find the index of the first occurrence of a substring, or return -1 if it is not present.",
+      "expected": "",
+      "response": "def first_occurrence(substring, string):\n    try:\n        return string.index(substring)\n    except ValueError:\n        return -1",
+      "score": 0.5,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "first_occurrence",
+        "passed": 1,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "banana",
+              "na"
+            ],
+            "expected": 2,
+            "actual": -1,
+            "passed": false
+          },
+          {
+            "input": [
+              "apple",
+              "z"
+            ],
+            "expected": -1,
+            "actual": -1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1262,
+      "benchmark_type": "code",
+      "prompt": "Write a function to transpose a matrix represented as a list of lists.",
+      "expected": "",
+      "response": "def transpose(matrix):\n    return [[row[i] for row in matrix] for i in range(len(matrix[0]))]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "transpose",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  4,
+                  5,
+                  6
+                ]
+              ]
+            ],
+            "expected": [
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                6
+              ]
+            ],
+            "actual": [
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                6
+              ]
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ]
+              ]
+            ],
+            "expected": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "actual": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1263,
+      "benchmark_type": "code",
+      "prompt": "Write a function to compute the sum of digits of a non-negative integer.",
+      "expected": "",
+      "response": "def sum_of_digits(n):\n    return sum(int(digit) for digit in str(n))",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "sum_of_digits",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              1234
+            ],
+            "expected": 10,
+            "actual": 10,
+            "passed": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1264,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the absolute difference of two numbers.",
+      "expected": "",
+      "response": "def absolute_difference(a, b):\n    return abs(a - b)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "absolute_difference",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              10,
+              4
+            ],
+            "expected": 6,
+            "actual": 6,
+            "passed": true
+          },
+          {
+            "input": [
+              3,
+              8
+            ],
+            "expected": 5,
+            "actual": 5,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1265,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the minimum value in a list.",
+      "expected": "",
+      "response": "def min_value(lst):\n    return min(lst)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "min_value",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                5,
+                2,
+                9
+              ]
+            ],
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                -1,
+                0,
+                4
+              ]
+            ],
+            "expected": -1,
+            "actual": -1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1266,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the average of a list of numbers.",
+      "expected": "",
+      "response": "def average(numbers):\n    return sum(numbers) / len(numbers) if numbers else 0",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "average",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                2,
+                4,
+                6
+              ]
+            ],
+            "expected": 4,
+            "actual": 4,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                5,
+                5
+              ]
+            ],
+            "expected": 5,
+            "actual": 5,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1267,
+      "benchmark_type": "code",
+      "prompt": "Write a function to count consonants in a string.",
+      "expected": "",
+      "response": "def count_consonants(string):\n    consonants = 'bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ'\n    return sum(1 for char in string if char in consonants)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "count_consonants",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "hello"
+            ],
+            "expected": 3,
+            "actual": 3,
+            "passed": true
+          },
+          {
+            "input": [
+              "aeiou"
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1268,
+      "benchmark_type": "code",
+      "prompt": "Write a function to reverse a list.",
+      "expected": "",
+      "response": "def reverse_list(input_list):\n    return input_list[::-1]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "reverse_list",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "expected": [
+              3,
+              2,
+              1
+            ],
+            "actual": [
+              3,
+              2,
+              1
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                "a",
+                "b"
+              ]
+            ],
+            "expected": [
+              "b",
+              "a"
+            ],
+            "actual": [
+              "b",
+              "a"
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1269,
+      "benchmark_type": "code",
+      "prompt": "Write a function to sort a list of numbers in ascending order.",
+      "expected": "",
+      "response": "def sort_numbers(numbers):\n    return sorted(numbers)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "sort_numbers",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                3,
+                1,
+                2
+              ]
+            ],
+            "expected": [
+              1,
+              2,
+              3
+            ],
+            "actual": [
+              1,
+              2,
+              3
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                5,
+                -1,
+                4
+              ]
+            ],
+            "expected": [
+              -1,
+              4,
+              5
+            ],
+            "actual": [
+              -1,
+              4,
+              5
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1270,
+      "benchmark_type": "code",
+      "prompt": "Write a function to check if a number is prime.",
+      "expected": "",
+      "response": "def is_prime(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "is_prime",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              7
+            ],
+            "expected": true,
+            "actual": true,
+            "passed": true
+          },
+          {
+            "input": [
+              9
+            ],
+            "expected": false,
+            "actual": false,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1271,
+      "benchmark_type": "code",
+      "prompt": "Write a function to count uppercase letters in a string.",
+      "expected": "",
+      "response": "def count_uppercase_letters(s):\n    return sum(1 for c in s if c.isupper())",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "count_uppercase_letters",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "HeLLo"
+            ],
+            "expected": 3,
+            "actual": 3,
+            "passed": true
+          },
+          {
+            "input": [
+              "world"
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1272,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the first non-repeating character in a string, or an empty string if none exists.",
+      "expected": "",
+      "response": "def first_non_repeating_char(s):\n    char_count = {}\n    for char in s:\n        if char in char_count:\n            char_count[char] += 1\n        else:\n            char_count[char] = 1\n    \n    for char in s:\n        if char_count[char] == 1:\n            return char\n    \n    return \"\"",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "first_non_repeating_char",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "swiss"
+            ],
+            "expected": "w",
+            "actual": "w",
+            "passed": true
+          },
+          {
+            "input": [
+              "aabb"
+            ],
+            "expected": "",
+            "actual": "",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1273,
+      "benchmark_type": "code",
+      "prompt": "Write a function to merge two sorted lists into one sorted list.",
+      "expected": "",
+      "response": "def merge_sorted_lists(list1, list2):\n    merged_list = []\n    i, j = 0, 0\n    while i < len(list1) and j < len(list2):\n        if list1[i] < list2[j]:\n            merged_list.append(list1[i])\n            i += 1\n        else:\n            merged_list.append(list2[j])\n            j += 1\n    merged_list.extend(list1[i:])\n    merged_list.extend(list2[j:])\n    return merged_list",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "merge_sorted_lists",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "expected": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "actual": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [],
+              [
+                1
+              ]
+            ],
+            "expected": [
+              1
+            ],
+            "actual": [
+              1
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1274,
+      "benchmark_type": "code",
+      "prompt": "Write a function to square each number in a list.",
+      "expected": "",
+      "response": "def square_numbers(lst):\n    return [x**2 for x in lst]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "square_numbers",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "expected": [
+              1,
+              4,
+              9
+            ],
+            "actual": [
+              1,
+              4,
+              9
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                -2,
+                4
+              ]
+            ],
+            "expected": [
+              4,
+              16
+            ],
+            "actual": [
+              4,
+              16
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1275,
+      "benchmark_type": "code",
+      "prompt": "Write a function to remove all spaces from a string.",
+      "expected": "",
+      "response": "def remove_spaces(s):\n    return s.replace(\" \", \"\")",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "remove_spaces",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "a b c"
+            ],
+            "expected": "abc",
+            "actual": "abc",
+            "passed": true
+          },
+          {
+            "input": [
+              " no spaces "
+            ],
+            "expected": "nospaces",
+            "actual": "nospaces",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1276,
+      "benchmark_type": "code",
+      "prompt": "Write a function to clamp a number between a minimum and maximum value.",
+      "expected": "",
+      "response": "def clamp(value, min_value, max_value):\n    if value < min_value:\n        return min_value\n    elif value > max_value:\n        return max_value\n    else:\n        return value",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "clamp",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              5,
+              1,
+              10
+            ],
+            "expected": 5,
+            "actual": 5,
+            "passed": true
+          },
+          {
+            "input": [
+              12,
+              1,
+              10
+            ],
+            "expected": 10,
+            "actual": 10,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1277,
+      "benchmark_type": "code",
+      "prompt": "Write a function to multiply all numbers in a list.",
+      "expected": "",
+      "response": "def multiply_all_numbers(lst):\n    result = 1\n    for num in lst:\n        result *= num\n    return result",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "multiply_all_numbers",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                2,
+                3,
+                4
+              ]
+            ],
+            "expected": 24,
+            "actual": 24,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                5
+              ]
+            ],
+            "expected": 5,
+            "actual": 5,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1278,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the longest word in a sentence.",
+      "expected": "",
+      "response": "def longest_word(sentence):\n    words = sentence.split()\n    return max(words, key=len)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "longest_word",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "cat elephant dog"
+            ],
+            "expected": "elephant",
+            "actual": "elephant",
+            "passed": true
+          },
+          {
+            "input": [
+              "one three seven"
+            ],
+            "expected": "three",
+            "actual": "three",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1279,
+      "benchmark_type": "code",
+      "prompt": "Write a function to convert Celsius to Fahrenheit.",
+      "expected": "",
+      "response": "def celsius_to_fahrenheit(celsius):\n    return (celsius * 9/5) + 32",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "celsius_to_fahrenheit",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              0
+            ],
+            "expected": 32,
+            "actual": 32,
+            "passed": true
+          },
+          {
+            "input": [
+              100
+            ],
+            "expected": 212,
+            "actual": 212,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1280,
+      "benchmark_type": "code",
+      "prompt": "Write a function to count negative numbers in a list.",
+      "expected": "",
+      "response": "def count_negative_numbers(lst):\n    return sum(1 for x in lst if x < 0)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "count_negative_numbers",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                -1,
+                2,
+                -3
+              ]
+            ],
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1281,
+      "benchmark_type": "code",
+      "prompt": "Write a function to check whether a list is sorted in non-decreasing order.",
+      "expected": "",
+      "response": "def is_sorted(lst):\n    return all(lst[i] <= lst[i+1] for i in range(len(lst)-1))",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "is_sorted",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                2,
+                3
+              ]
+            ],
+            "expected": true,
+            "actual": true,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                3,
+                2,
+                1
+              ]
+            ],
+            "expected": false,
+            "actual": false,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1282,
+      "benchmark_type": "code",
+      "prompt": "Write a function to compute element-wise sums of two equal-length lists.",
+      "expected": "",
+      "response": "def sum_lists(list1, list2):\n    if len(list1) != len(list2):\n        raise ValueError(\"Lists must have the same length\")\n    return [a + b for a, b in zip(list1, list2)]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "sum_lists",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                4,
+                5,
+                6
+              ]
+            ],
+            "expected": [
+              5,
+              7,
+              9
+            ],
+            "actual": [
+              5,
+              7,
+              9
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                0
+              ],
+              [
+                7
+              ]
+            ],
+            "expected": [
+              7
+            ],
+            "actual": [
+              7
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1283,
+      "benchmark_type": "code",
+      "prompt": "Write a function to replace spaces in a string with hyphens.",
+      "expected": "",
+      "response": "def replace_spaces_with_hyphens(s):\n    return s.replace(\" \", \"-\")",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "replace_spaces_with_hyphens",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "hello world"
+            ],
+            "expected": "hello-world",
+            "actual": "hello-world",
+            "passed": true
+          },
+          {
+            "input": [
+              "a b c"
+            ],
+            "expected": "a-b-c",
+            "actual": "a-b-c",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1284,
+      "benchmark_type": "code",
+      "prompt": "Write a function to count unique characters in a string.",
+      "expected": "",
+      "response": "def count_unique_chars(s):\n    return len(set(s))",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "count_unique_chars",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              "hello"
+            ],
+            "expected": 4,
+            "actual": 4,
+            "passed": true
+          },
+          {
+            "input": [
+              "aaaa"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1285,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the median of an odd-length list of numbers.",
+      "expected": "",
+      "response": "def median_odd_length(lst):\n    lst.sort()\n    length = len(lst)\n    middle_index = length // 2\n    return lst[middle_index]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "median_odd_length",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "expected": 2,
+            "actual": 2,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                5,
+                7,
+                9
+              ]
+            ],
+            "expected": 7,
+            "actual": 7,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1286,
+      "benchmark_type": "code",
+      "prompt": "Write a function to split a list into chunks of size n.",
+      "expected": "",
+      "response": "def split_list(lst, n):\n    return [lst[i:i+n] for i in range(0, len(lst), n)]",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "split_list",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              2
+            ],
+            "expected": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "actual": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ],
+              2
+            ],
+            "expected": [
+              [
+                1,
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "actual": [
+              [
+                1,
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1287,
+      "benchmark_type": "code",
+      "prompt": "Write a function to return the last digit of an integer.",
+      "expected": "",
+      "response": "def last_digit(n):\n    return n % 10",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "last_digit",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              123
+            ],
+            "expected": 3,
+            "actual": 3,
+            "passed": true
+          },
+          {
+            "input": [
+              40
+            ],
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1288,
+      "benchmark_type": "code",
+      "prompt": "Write a function to check whether all numbers in a list are positive.",
+      "expected": "",
+      "response": "def all_positive(lst):\n    return all(x > 0 for x in lst)",
+      "score": 1,
+      "scoring_method": "code_execution",
+      "score_details": {
+        "function_name": "all_positive",
+        "passed": 2,
+        "total": 2,
+        "results": [
+          {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            "expected": true,
+            "actual": true,
+            "passed": true
+          },
+          {
+            "input": [
+              [
+                1,
+                -1,
+                2
+              ]
+            ],
+            "expected": false,
+            "actual": false,
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "benchmark_id": 1289,
+      "benchmark_type": "summary",
+      "prompt": "Artificial intelligence automates routine tasks and helps people make decisions from data.",
+      "expected": "AI automates tasks and supports data-driven decisions.",
+      "response": "Here is a summary of the passage:\n\nAI automates routine tasks and makes decisions based on data.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1290,
+      "benchmark_type": "summary",
+      "prompt": "Remote work offers flexibility and saves commuting time but can make collaboration harder.",
+      "expected": "Remote work increases flexibility but can make collaboration harder.",
+      "response": "Here is a summary of the passage:\n\nRemote work provides flexibility and reduces commute time, but it also presents challenges for effective collaboration.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1291,
+      "benchmark_type": "summary",
+      "prompt": "Electric vehicles reduce tailpipe emissions but still depend on battery production and charging networks.",
+      "expected": "Electric vehicles lower emissions but rely on batteries and charging infrastructure.",
+      "response": "Here is a concise summary of the passage:\n\nWhile electric vehicles decrease tailpipe emissions, they still rely on the production of batteries and charging infrastructure.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1292,
+      "benchmark_type": "summary",
+      "prompt": "Online education broadens access to learning but can struggle with engagement and completion.",
+      "expected": "Online education expands access but can make engagement harder.",
+      "response": "Here is a concise summary of the passage:\n\nOnline education provides wider access to learning, but often faces challenges in keeping students engaged and completing courses.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1293,
+      "benchmark_type": "summary",
+      "prompt": "Cybersecurity improves through strong passwords, software updates, and employee awareness.",
+      "expected": "Cybersecurity improves with good password habits, updates, and training.",
+      "response": "Here is a concise summary of the passage:\n\nCybersecurity can be improved through measures such as using strong passwords, keeping software up to date, and educating employees on best practices.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1294,
+      "benchmark_type": "summary",
+      "prompt": "Cloud computing lets organizations scale services quickly without owning all physical hardware.",
+      "expected": "Cloud computing helps organizations scale without managing all hardware.",
+      "response": "Here is a concise summary of the passage:\n\nCloud computing enables organizations to scale services rapidly without having to physically own and manage all necessary equipment.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1295,
+      "benchmark_type": "summary",
+      "prompt": "Solar energy creates electricity from sunlight and can lower long-term energy costs.",
+      "expected": "Solar energy generates electricity from sunlight and can reduce energy costs.",
+      "response": "Solar energy produces electricity by harnessing sunlight, which can lead to reduced long-term energy expenses.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1296,
+      "benchmark_type": "summary",
+      "prompt": "Public transportation reduces traffic congestion and pollution when systems are reliable and affordable.",
+      "expected": "Reliable public transportation can reduce congestion and pollution.",
+      "response": "Here is a concise summary of the passage:\n\nReliable and affordable public transportation can reduce traffic congestion and air pollution.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1297,
+      "benchmark_type": "summary",
+      "prompt": "Exercise improves heart health, strengthens muscles, and helps lower stress.",
+      "expected": "Exercise supports physical health and reduces stress.",
+      "response": "Here is a summary of the passage:\n\nExercise has multiple benefits, including improving heart health and reducing stress.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1298,
+      "benchmark_type": "summary",
+      "prompt": "Healthy diets lower the risk of chronic disease and support long-term well-being.",
+      "expected": "Healthy diets reduce disease risk and support long-term health.",
+      "response": "Healthy diets can help reduce the risk of chronic diseases, promoting overall well-being.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1299,
+      "benchmark_type": "summary",
+      "prompt": "Blockchain can improve traceability and transparency but still faces regulation and scale challenges.",
+      "expected": "Blockchain improves transparency but faces regulation and scalability challenges.",
+      "response": "Blockchain can enhance traceability and transparency, but it also encounters regulatory hurdles and scalability issues.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1300,
+      "benchmark_type": "summary",
+      "prompt": "Space exploration drives scientific discovery and innovation but requires large budgets and careful planning.",
+      "expected": "Space exploration advances science but requires high investment and planning.",
+      "response": "Here is a summary of the passage:\n\nSpace exploration drives scientific discovery and innovation, but it demands significant funding and meticulous planning.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1301,
+      "benchmark_type": "summary",
+      "prompt": "Recycling reduces landfill waste and conserves materials when sorting systems work well.",
+      "expected": "Recycling cuts waste and conserves materials when systems work effectively.",
+      "response": "Here is a concise summary of the passage:\n\nRecycling helps reduce landfill waste and conserve resources when effective sorting systems are in place.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1302,
+      "benchmark_type": "summary",
+      "prompt": "Water conservation helps communities protect freshwater supplies during growing demand.",
+      "expected": "Water conservation protects limited freshwater supplies.",
+      "response": "Water conservation helps communities ensure a steady supply of freshwater by reducing demand, and it is crucial for protecting this vital resource during times of increasing need.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1303,
+      "benchmark_type": "summary",
+      "prompt": "Vaccination prevents many infectious diseases and protects communities through wider immunity.",
+      "expected": "Vaccination prevents disease and helps protect communities.",
+      "response": "Here is a concise summary of the passage:\n\nVaccination prevents many infectious diseases, providing personal protection. It also promotes community immunity by protecting others from contracting illnesses.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1304,
+      "benchmark_type": "summary",
+      "prompt": "Data privacy matters because people increasingly share personal information across digital services.",
+      "expected": "Data privacy is increasingly important as more personal data is shared online.",
+      "response": "Here is a concise summary of the passage:\n\nData privacy is important due to the growing trend of sharing personal information online.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1305,
+      "benchmark_type": "summary",
+      "prompt": "5G networks offer faster connectivity and lower latency for many mobile applications.",
+      "expected": "5G provides faster and lower-latency mobile connectivity.",
+      "response": "Here is a summary of the passage:\n\n5G networks provide faster connectivity and lower latency, making them suitable for various mobile applications.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1306,
+      "benchmark_type": "summary",
+      "prompt": "Tourism supports local economies but can strain infrastructure and natural environments.",
+      "expected": "Tourism boosts economies but can pressure infrastructure and the environment.",
+      "response": "Here is a concise summary of the passage:\n\nTourism benefits local economies, but also puts pressure on infrastructure and natural environments.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1307,
+      "benchmark_type": "summary",
+      "prompt": "Urban farming brings food production closer to cities and can shorten supply chains.",
+      "expected": "Urban farming grows food closer to cities and shortens supply chains.",
+      "response": "Here is a concise summary:\n\nUrban farming shortens supply chains by bringing food production closer to cities, making it more accessible and efficient.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1308,
+      "benchmark_type": "summary",
+      "prompt": "Machine learning finds patterns in data and powers predictions in many applications.",
+      "expected": "Machine learning discovers patterns in data to make predictions.",
+      "response": "Here is a summary of the passage:\n\nMachine learning identifies patterns in data to inform predictions across various applications.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1309,
+      "benchmark_type": "summary",
+      "prompt": "Libraries provide free access to knowledge, technology, and community programs.",
+      "expected": "Libraries offer free access to information, technology, and programs.",
+      "response": "Libraries offer free access to knowledge, technology, and community programs.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1310,
+      "benchmark_type": "summary",
+      "prompt": "Renewable energy reduces dependence on fossil fuels and supports cleaner power generation.",
+      "expected": "Renewable energy lowers fossil-fuel dependence and supports cleaner power.",
+      "response": "Here is a concise summary of the passage:\n\nRenewable energy decreases reliance on fossil fuels, promoting a shift to cleaner power sources.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1311,
+      "benchmark_type": "summary",
+      "prompt": "Smartphones combine communication, internet access, and software tools in one device.",
+      "expected": "Smartphones combine communication, internet access, and tools in one device.",
+      "response": "Here is a concise summary of the passage:\n\nSmartphones integrate communication, internet access, and software capabilities into a single device.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1312,
+      "benchmark_type": "summary",
+      "prompt": "Mental health awareness encourages early support and reduces stigma around treatment.",
+      "expected": "Mental health awareness promotes early support and reduces stigma.",
+      "response": "Here is a concise summary of the passage:\n\nRaising mental health awareness helps to reduce the stigma surrounding treatment and promotes early support.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1313,
+      "benchmark_type": "summary",
+      "prompt": "E-commerce makes shopping convenient but also increases competition for physical stores.",
+      "expected": "E-commerce adds convenience while increasing pressure on physical retailers.",
+      "response": "Here is a concise summary of the passage:\n\nE-commerce has made shopping more convenient, but it has also increased competition for physical stores.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1314,
+      "benchmark_type": "summary",
+      "prompt": "Deforestation reduces biodiversity and contributes to climate-related problems.",
+      "expected": "Deforestation harms biodiversity and worsens climate problems.",
+      "response": "Here is a summary of the passage:\n\nDeforestation has negative effects on both biodiversity and the environment, contributing to climate-related issues.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1315,
+      "benchmark_type": "summary",
+      "prompt": "Robotics improves efficiency in manufacturing, logistics, and some forms of service work.",
+      "expected": "Robotics increases efficiency in industry and services.",
+      "response": "Robotics increases efficiency in various industries, including manufacturing, logistics, and certain service sectors.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1316,
+      "benchmark_type": "summary",
+      "prompt": "Digital payments speed up transactions and reduce the need for cash handling.",
+      "expected": "Digital payments make transactions faster and reduce cash use.",
+      "response": "Here is a concise summary of the passage:\n\nDigital payments accelerate transactions and minimize the use of physical currency.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1317,
+      "benchmark_type": "summary",
+      "prompt": "Open-source software lets communities inspect, improve, and share code collaboratively.",
+      "expected": "Open-source software enables collaborative improvement and sharing of code.",
+      "response": "Here is a summary of the passage:\n\nOpen-source software allows for collaborative development and improvement through community inspection and sharing.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1318,
+      "benchmark_type": "summary",
+      "prompt": "Biodiversity helps ecosystems stay resilient and support food, water, and climate systems.",
+      "expected": "Biodiversity strengthens resilient ecosystems and essential natural systems.",
+      "response": "Biodiversity plays a crucial role in maintaining ecosystem resilience and supporting essential systems such as food, water, and climate.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1319,
+      "benchmark_type": "summary",
+      "prompt": "Video conferencing supports remote communication but can cause fatigue during long meetings.",
+      "expected": "Video conferencing enables remote communication but can cause fatigue.",
+      "response": "Here is a summary of the passage:\n\nVideo conferencing can facilitate remote communication, but it may lead to fatigue if prolonged.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1320,
+      "benchmark_type": "summary",
+      "prompt": "Electric grids need modernization to support renewable energy and rising demand.",
+      "expected": "Electric grids must modernize to handle renewables and higher demand.",
+      "response": "The electric grid needs to be updated to accommodate the growth of renewable energy sources and increasing electricity demand.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1321,
+      "benchmark_type": "summary",
+      "prompt": "Wearable devices track health metrics and fitness activity for everyday users.",
+      "expected": "Wearables monitor health and fitness metrics.",
+      "response": "Here is a summary of the passage:\n\nWearable devices monitor daily health and fitness data for everyday individuals.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1322,
+      "benchmark_type": "summary",
+      "prompt": "Food waste represents lost resources and can be reduced through better planning.",
+      "expected": "Food waste wastes resources and can be reduced with better planning.",
+      "response": "Here is a summary of the passage:\n\nReducing food waste requires better planning, which helps to preserve resources that would otherwise be lost.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1323,
+      "benchmark_type": "summary",
+      "prompt": "Autonomous vehicles could improve safety and efficiency but still face regulatory and technical hurdles.",
+      "expected": "Autonomous vehicles may improve transport but still face technical and regulatory hurdles.",
+      "response": "Autonomous vehicles have the potential to enhance safety and efficiency, but they are also hindered by regulatory and technological challenges.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1324,
+      "benchmark_type": "summary",
+      "prompt": "Ocean pollution harms marine life and often comes from plastics and untreated waste.",
+      "expected": "Ocean pollution damages marine life and is often driven by plastics and waste.",
+      "response": "Here is a concise summary of the passage:\n\nOcean pollution harms marine life, primarily caused by plastics and untreated waste.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1325,
+      "benchmark_type": "summary",
+      "prompt": "Financial literacy helps people budget, save, and make informed borrowing decisions.",
+      "expected": "Financial literacy helps people manage money and borrowing wisely.",
+      "response": "Financial literacy enables individuals to manage their finances effectively by budgeting, saving, and making smart borrowing choices. It empowers them with the knowledge to make informed financial decisions.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1326,
+      "benchmark_type": "summary",
+      "prompt": "Agricultural technology can raise crop yields through sensors, automation, and better data.",
+      "expected": "Agricultural technology can improve yields through data and automation.",
+      "response": "Agricultural technology improves crop yields by using sensors, automation, and data analysis to optimize farming practices. It enables more efficient and effective cultivation methods, leading to increased production.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1327,
+      "benchmark_type": "summary",
+      "prompt": "Telemedicine expands access to healthcare for patients who cannot easily travel.",
+      "expected": "Telemedicine improves healthcare access for patients who cannot travel easily.",
+      "response": "Here is a concise summary of the passage:\n\nTelemedicine increases access to healthcare for individuals with mobility issues, providing a convenient alternative to traditional hospital visits.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1328,
+      "benchmark_type": "summary",
+      "prompt": "Internet of Things connects physical devices to collect data and automate tasks.",
+      "expected": "The Internet of Things connects devices for data collection and automation.",
+      "response": "The Internet of Things (IoT) enables physical devices to be connected, collecting data and automating tasks as a result.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1329,
+      "benchmark_type": "summary",
+      "prompt": "Climate adaptation includes building resilient infrastructure and preparing for extreme weather.",
+      "expected": "Climate adaptation focuses on resilience and preparation for extreme weather.",
+      "response": "Here is a concise summary of the passage:\n\nClimate adaptation involves building resilience through infrastructure development and preparing for severe weather events.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1330,
+      "benchmark_type": "summary",
+      "prompt": "Virtual reality creates immersive digital environments for training, entertainment, and design.",
+      "expected": "Virtual reality creates immersive environments for training and entertainment.",
+      "response": "Here is a concise summary of the passage:\n\nVirtual reality provides immersive digital environments for various purposes.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1331,
+      "benchmark_type": "summary",
+      "prompt": "Museums preserve culture and history while educating the public.",
+      "expected": "Museums preserve culture and educate the public.",
+      "response": "Here is a concise summary of the passage:\n\nMuseums serve as cultural and historical preservation centers, also educating the general public about these subjects.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1332,
+      "benchmark_type": "summary",
+      "prompt": "Clean water access improves health outcomes and supports community development.",
+      "expected": "Access to clean water improves health and development.",
+      "response": "Here is a concise summary of the passage:\n\nAccess to clean water improves overall health and supports community growth.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1333,
+      "benchmark_type": "summary",
+      "prompt": "Entrepreneurship creates innovation and jobs but involves uncertainty and financial risk.",
+      "expected": "Entrepreneurship drives innovation and jobs but involves risk.",
+      "response": "Entrepreneurship drives innovation and job creation, but also carries uncertainty and financial risk. It requires balancing these competing factors to succeed.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1334,
+      "benchmark_type": "summary",
+      "prompt": "Teamwork helps people combine strengths and solve larger problems together.",
+      "expected": "Teamwork combines strengths to solve problems more effectively.",
+      "response": "Here is a concise summary of the passage:\n\nTeamwork enables individuals to pool their strengths and tackle complex issues collectively.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1335,
+      "benchmark_type": "summary",
+      "prompt": "Email remains widely used for formal communication and record keeping.",
+      "expected": "Email is still widely used for formal communication and records.",
+      "response": "Here is a summary of the passage:\n\nEmail is commonly used for formal communication and record-keeping purposes.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1336,
+      "benchmark_type": "summary",
+      "prompt": "Satellites support communication, navigation, and weather forecasting across the world.",
+      "expected": "Satellites enable communication, navigation, and forecasting.",
+      "response": "Here is a concise summary of the passage:\n\nSatellites play a crucial role in supporting global communication, navigation, and weather forecasting.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1337,
+      "benchmark_type": "summary",
+      "prompt": "Air quality affects public health and can improve when emissions are reduced.",
+      "expected": "Air quality influences health and improves when emissions fall.",
+      "response": "Here is a concise summary of the passage:\n\nReducing emissions improves air quality, which positively impacts public health.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    },
+    {
+      "benchmark_id": 1338,
+      "benchmark_type": "summary",
+      "prompt": "Digital archives protect historical records and make them easier to search.",
+      "expected": "Digital archives preserve records and make them easier to access.",
+      "response": "Here is a concise summary of the passage:\n\nDigital archives preserve and facilitate access to historical records, making them searchable.",
+      "score": 0.8,
+      "scoring_method": "llm_judge",
+      "score_details": {
+        "judge_raw_score": 4,
+        "judge_response": "4"
+      }
+    }
+  ]
+}

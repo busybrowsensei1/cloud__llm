@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: llm-eval-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: llm-eval-api
+  template:
+    metadata:
+      labels:
+        app: llm-eval-api
+    spec:
+      containers:
+        - name: api
+          image: llm-eval-api:latest
+          ports:
+            - containerPort: 8000
+          env:
+            - name: DATABASE_URL
+              value: postgresql://postgres:postgres@postgres:5432/llm_eval
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: llm-eval-secrets
+                  key: OPENAI_API_KEY
+            - name: ANTHROPIC_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: llm-eval-secrets
+                  key: ANTHROPIC_API_KEY

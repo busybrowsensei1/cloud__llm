@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+psycopg2-binary
+sqlalchemy
+pydantic
+requests
+openai
+anthropic
+python-dotenv
+reportlab
+tqdm
+
+#export PATH="$PATH:/c/Program Files/Docker/Docker/resources/bin"

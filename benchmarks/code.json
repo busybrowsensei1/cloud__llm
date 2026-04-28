@@ -1,0 +1,1445 @@
+[
+  {
+    "type": "code",
+    "prompt": "Write a function to return the sum of two numbers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          2,
+          3
+        ],
+        "output": 5
+      },
+      {
+        "input": [
+          10,
+          5
+        ],
+        "output": 15
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the product of two numbers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          2,
+          3
+        ],
+        "output": 6
+      },
+      {
+        "input": [
+          5,
+          5
+        ],
+        "output": 25
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to check if a number is even.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          4
+        ],
+        "output": true
+      },
+      {
+        "input": [
+          7
+        ],
+        "output": false
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to find the maximum of two numbers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          3,
+          7
+        ],
+        "output": 7
+      },
+      {
+        "input": [
+          10,
+          2
+        ],
+        "output": 10
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to reverse a string.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "abc"
+        ],
+        "output": "cba"
+      },
+      {
+        "input": [
+          "hello"
+        ],
+        "output": "olleh"
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to count vowels in a string.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "hello"
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          "xyz"
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to find the length of a list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          []
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to check if a string is a palindrome.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "madam"
+        ],
+        "output": true
+      },
+      {
+        "input": [
+          "hello"
+        ],
+        "output": false
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to compute the factorial of a non-negative integer.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          5
+        ],
+        "output": 120
+      },
+      {
+        "input": [
+          0
+        ],
+        "output": 1
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to compute the nth Fibonacci number where Fibonacci(0)=0 and Fibonacci(1)=1.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          7
+        ],
+        "output": 13
+      },
+      {
+        "input": [
+          1
+        ],
+        "output": 1
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to remove duplicate items from a list while preserving order.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            2,
+            3,
+            1
+          ]
+        ],
+        "output": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "input": [
+          [
+            "a",
+            "a",
+            "b"
+          ]
+        ],
+        "output": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to count how many times a target value appears in a list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            1,
+            1
+          ],
+          1
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          [
+            4,
+            5,
+            6
+          ],
+          7
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to flatten a nested list that contains lists nested by one level only.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ],
+            []
+          ]
+        ],
+        "output": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "input": [
+          [
+            [
+              5
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        ],
+        "output": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to rotate a list to the right by k steps.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          1
+        ],
+        "output": [
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "input": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          2
+        ],
+        "output": [
+          3,
+          4,
+          1,
+          2
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the second largest number in a list of distinct integers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            5,
+            1,
+            9,
+            3
+          ]
+        ],
+        "output": 5
+      },
+      {
+        "input": [
+          [
+            10,
+            8
+          ]
+        ],
+        "output": 8
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to check whether two strings are anagrams ignoring case.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "Listen",
+          "Silent"
+        ],
+        "output": true
+      },
+      {
+        "input": [
+          "Hello",
+          "World"
+        ],
+        "output": false
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to find the intersection of two lists without duplicate values in the output.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "output": [
+          2,
+          3
+        ]
+      },
+      {
+        "input": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "output": []
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to count the number of words in a sentence.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "one two three"
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          "hello"
+        ],
+        "output": 1
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to compute the greatest common divisor of two positive integers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          54,
+          24
+        ],
+        "output": 6
+      },
+      {
+        "input": [
+          7,
+          3
+        ],
+        "output": 1
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to compute the least common multiple of two positive integers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          4,
+          6
+        ],
+        "output": 12
+      },
+      {
+        "input": [
+          5,
+          7
+        ],
+        "output": 35
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to convert a lowercase string to title case.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "hello world"
+        ],
+        "output": "Hello World"
+      },
+      {
+        "input": [
+          "python programming"
+        ],
+        "output": "Python Programming"
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return all even numbers from a list while preserving order.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "output": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "input": [
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "output": []
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to find the index of the first occurrence of a substring, or return -1 if it is not present.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "banana",
+          "na"
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          "apple",
+          "z"
+        ],
+        "output": -1
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to transpose a matrix represented as a list of lists.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ]
+        ],
+        "output": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "input": [
+          [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "output": [
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to compute the sum of digits of a non-negative integer.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          1234
+        ],
+        "output": 10
+      },
+      {
+        "input": [
+          0
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the absolute difference of two numbers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          10,
+          4
+        ],
+        "output": 6
+      },
+      {
+        "input": [
+          3,
+          8
+        ],
+        "output": 5
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the minimum value in a list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            5,
+            2,
+            9
+          ]
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          [
+            -1,
+            0,
+            4
+          ]
+        ],
+        "output": -1
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the average of a list of numbers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "output": 4.0
+      },
+      {
+        "input": [
+          [
+            5,
+            5
+          ]
+        ],
+        "output": 5.0
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to count consonants in a string.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "hello"
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          "aeiou"
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to reverse a list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "output": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "input": [
+          [
+            "a",
+            "b"
+          ]
+        ],
+        "output": [
+          "b",
+          "a"
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to sort a list of numbers in ascending order.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "output": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "input": [
+          [
+            5,
+            -1,
+            4
+          ]
+        ],
+        "output": [
+          -1,
+          4,
+          5
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to check if a number is prime.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          7
+        ],
+        "output": true
+      },
+      {
+        "input": [
+          9
+        ],
+        "output": false
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to count uppercase letters in a string.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "HeLLo"
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          "world"
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the first non-repeating character in a string, or an empty string if none exists.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "swiss"
+        ],
+        "output": "w"
+      },
+      {
+        "input": [
+          "aabb"
+        ],
+        "output": ""
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to merge two sorted lists into one sorted list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "output": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "input": [
+          [],
+          [
+            1
+          ]
+        ],
+        "output": [
+          1
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to square each number in a list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "output": [
+          1,
+          4,
+          9
+        ]
+      },
+      {
+        "input": [
+          [
+            -2,
+            4
+          ]
+        ],
+        "output": [
+          4,
+          16
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to remove all spaces from a string.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "a b c"
+        ],
+        "output": "abc"
+      },
+      {
+        "input": [
+          " no spaces "
+        ],
+        "output": "nospaces"
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to clamp a number between a minimum and maximum value.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          5,
+          1,
+          10
+        ],
+        "output": 5
+      },
+      {
+        "input": [
+          12,
+          1,
+          10
+        ],
+        "output": 10
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to multiply all numbers in a list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "output": 24
+      },
+      {
+        "input": [
+          [
+            5
+          ]
+        ],
+        "output": 5
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the longest word in a sentence.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "cat elephant dog"
+        ],
+        "output": "elephant"
+      },
+      {
+        "input": [
+          "one three seven"
+        ],
+        "output": "three"
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to convert Celsius to Fahrenheit.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          0
+        ],
+        "output": 32.0
+      },
+      {
+        "input": [
+          100
+        ],
+        "output": 212.0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to count negative numbers in a list.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            -1,
+            2,
+            -3
+          ]
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to check whether a list is sorted in non-decreasing order.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "output": true
+      },
+      {
+        "input": [
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "output": false
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to compute element-wise sums of two equal-length lists.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "output": [
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "input": [
+          [
+            0
+          ],
+          [
+            7
+          ]
+        ],
+        "output": [
+          7
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to replace spaces in a string with hyphens.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "hello world"
+        ],
+        "output": "hello-world"
+      },
+      {
+        "input": [
+          "a b c"
+        ],
+        "output": "a-b-c"
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to count unique characters in a string.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          "hello"
+        ],
+        "output": 4
+      },
+      {
+        "input": [
+          "aaaa"
+        ],
+        "output": 1
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the median of an odd-length list of numbers.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "output": 2
+      },
+      {
+        "input": [
+          [
+            9,
+            5,
+            7
+          ]
+        ],
+        "output": 7
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to split a list into chunks of size n.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          2
+        ],
+        "output": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "input": [
+          [
+            1,
+            2,
+            3
+          ],
+          2
+        ],
+        "output": [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    ],
+    "metadata": {
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to return the last digit of an integer.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          123
+        ],
+        "output": 3
+      },
+      {
+        "input": [
+          40
+        ],
+        "output": 0
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "code",
+    "prompt": "Write a function to check whether all numbers in a list are positive.",
+    "expected": "",
+    "test_cases": [
+      {
+        "input": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "output": true
+      },
+      {
+        "input": [
+          [
+            1,
+            -1,
+            2
+          ]
+        ],
+        "output": false
+      }
+    ],
+    "metadata": {
+      "difficulty": "easy"
+    }
+  }
+]

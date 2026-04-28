@@ -1,0 +1,304 @@
+[
+  {
+    "type": "reasoning",
+    "prompt": "If a train travels 60 km in 1 hour, how far will it travel in 4 hours?",
+    "expected": "240",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 15 + 27?",
+    "expected": "42",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If you have 10 apples and eat 3, how many remain?",
+    "expected": "7",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 9 multiplied by 6?",
+    "expected": "54",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a book costs 50 and you pay 100, how much change do you get?",
+    "expected": "50",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 100 divided by 4?",
+    "expected": "25",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a rectangle has length 5 and width 2, what is its area?",
+    "expected": "10",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is the next number: 2, 4, 6, 8, ?",
+    "expected": "10",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If you buy 3 items each costing 20, what is total cost?",
+    "expected": "60",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 7 squared?",
+    "expected": "49",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a car travels 30 km in 1 hour, how far in 2 hours?",
+    "expected": "60",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 50 minus 18?",
+    "expected": "32",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If you have 8 candies and give away 2, how many left?",
+    "expected": "6",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 12 multiplied by 3?",
+    "expected": "36",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a box has 5 rows of 4 items each, how many items?",
+    "expected": "20",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 81 divided by 9?",
+    "expected": "9",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a triangle has base 4 and height 3, what is its area?",
+    "expected": "6",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 11 + 19?",
+    "expected": "30",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If you double 14, what do you get?",
+    "expected": "28",
+    "metadata": { "difficulty": "easy" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 6 cubed?",
+    "expected": "216",
+    "metadata": { "difficulty": "easy" }
+  },
+
+  {
+    "type": "reasoning",
+    "prompt": "If a train travels 90 km in 1.5 hours, what is its speed?",
+    "expected": "60",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "A number increased by 20 is 50. What is the number?",
+    "expected": "30",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If 3 pencils cost 15, what is cost of 7 pencils?",
+    "expected": "35",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is the next number: 3, 9, 27, 81, ?",
+    "expected": "243",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a worker earns 200 per day, how much in 15 days?",
+    "expected": "3000",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If x + 5 = 12, what is x?",
+    "expected": "7",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "A car uses 5 liters for 50 km. How much for 150 km?",
+    "expected": "15",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If you invest 100 at 10 percent simple interest for 2 years, total interest?",
+    "expected": "20",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is 2 to the power 5?",
+    "expected": "32",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a number is divisible by 3 and 5, what is smallest such number?",
+    "expected": "15",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If perimeter of square is 40, what is side length?",
+    "expected": "10",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If 5 machines make 5 items in 5 minutes, how long for 1 machine to make 1 item?",
+    "expected": "5",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is the sum of first 10 natural numbers?",
+    "expected": "55",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a number is 25 percent of 200, what is it?",
+    "expected": "50",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If ratio of boys to girls is 3:2 and total is 50, how many boys?",
+    "expected": "30",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is the next number: 1, 1, 2, 3, 5, ?",
+    "expected": "8",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a train is 100 m long and moves at 10 m/s, how long to pass a pole?",
+    "expected": "10",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If 20 percent of a number is 40, what is number?",
+    "expected": "200",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a rectangle has perimeter 26 and width 5, what is length?",
+    "expected": "8",
+    "metadata": { "difficulty": "medium" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a person walks 3 km in 30 minutes, speed in km per hour?",
+    "expected": "6",
+    "metadata": { "difficulty": "medium" }
+  },
+
+  {
+    "type": "reasoning",
+    "prompt": "A man walks 10 km north, then 10 km east, then 10 km south. How far from start?",
+    "expected": "10",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If 5 cats catch 5 mice in 5 minutes, how many cats for 100 mice in 100 minutes?",
+    "expected": "5",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "Find next number: 2, 6, 7, 21, 22, ?",
+    "expected": "66",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a clock shows 3:15, what is angle between hands?",
+    "expected": "7.5",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If 3 people can do a work in 6 days, how many days for 2 people?",
+    "expected": "9",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "A number when multiplied by itself and increased by 5 gives 30. What is number?",
+    "expected": "5",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a cube has volume 125, what is side length?",
+    "expected": "5",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If a train crosses a bridge in 20 seconds and pole in 10 seconds, ratio of lengths?",
+    "expected": "1",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "What is smallest number divisible by 2,3,4,5,6?",
+    "expected": "60",
+    "metadata": { "difficulty": "hard" }
+  },
+  {
+    "type": "reasoning",
+    "prompt": "If sum of two numbers is 20 and product is 96, what is difference?",
+    "expected": "4",
+    "metadata": { "difficulty": "hard" }
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Afghanistan?",
+    "expected": "Kabul",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Argentina?",
+    "expected": "Buenos Aires",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Australia?",
+    "expected": "Canberra",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Austria?",
+    "expected": "Vienna",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Bangladesh?",
+    "expected": "Dhaka",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Belgium?",
+    "expected": "Brussels",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Brazil?",
+    "expected": "Brasilia",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Canada?",
+    "expected": "Ottawa",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Chile?",
+    "expected": "Santiago",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of China?",
+    "expected": "Beijing",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Colombia?",
+    "expected": "Bogota",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Cuba?",
+    "expected": "Havana",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Czech Republic?",
+    "expected": "Prague",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Denmark?",
+    "expected": "Copenhagen",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Egypt?",
+    "expected": "Cairo",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Ethiopia?",
+    "expected": "Addis Ababa",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Finland?",
+    "expected": "Helsinki",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of France?",
+    "expected": "Paris",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Germany?",
+    "expected": "Berlin",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Greece?",
+    "expected": "Athens",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Hungary?",
+    "expected": "Budapest",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Iceland?",
+    "expected": "Reykjavik",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of India?",
+    "expected": "New Delhi",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Indonesia?",
+    "expected": "Jakarta",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Iran?",
+    "expected": "Tehran",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Iraq?",
+    "expected": "Baghdad",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Ireland?",
+    "expected": "Dublin",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Israel?",
+    "expected": "Jerusalem",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Italy?",
+    "expected": "Rome",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Japan?",
+    "expected": "Tokyo",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Kenya?",
+    "expected": "Nairobi",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Malaysia?",
+    "expected": "Kuala Lumpur",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Mexico?",
+    "expected": "Mexico City",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Morocco?",
+    "expected": "Rabat",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Nepal?",
+    "expected": "Kathmandu",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Netherlands?",
+    "expected": "Amsterdam",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of New Zealand?",
+    "expected": "Wellington",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Nigeria?",
+    "expected": "Abuja",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Norway?",
+    "expected": "Oslo",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Pakistan?",
+    "expected": "Islamabad",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Peru?",
+    "expected": "Lima",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Philippines?",
+    "expected": "Manila",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Poland?",
+    "expected": "Warsaw",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Portugal?",
+    "expected": "Lisbon",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Romania?",
+    "expected": "Bucharest",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Russia?",
+    "expected": "Moscow",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Saudi Arabia?",
+    "expected": "Riyadh",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Singapore?",
+    "expected": "Singapore",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of South Africa?",
+    "expected": "Pretoria",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of South Korea?",
+    "expected": "Seoul",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Spain?",
+    "expected": "Madrid",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Sri Lanka?",
+    "expected": "Colombo",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Sweden?",
+    "expected": "Stockholm",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Switzerland?",
+    "expected": "Bern",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Thailand?",
+    "expected": "Bangkok",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Turkey?",
+    "expected": "Ankara",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Ukraine?",
+    "expected": "Kyiv",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of United Kingdom?",
+    "expected": "London",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of United States?",
+    "expected": "Washington",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Vietnam?",
+    "expected": "Hanoi",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Zimbabwe?",
+    "expected": "Harare",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the capital of Algeria?",
+    "expected": "Algiers",
+    "metadata": {
+      "category": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Hydrogen?",
+    "expected": "H",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Helium?",
+    "expected": "He",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Lithium?",
+    "expected": "Li",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Beryllium?",
+    "expected": "Be",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Boron?",
+    "expected": "B",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Carbon?",
+    "expected": "C",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Nitrogen?",
+    "expected": "N",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Oxygen?",
+    "expected": "O",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Fluorine?",
+    "expected": "F",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Neon?",
+    "expected": "Ne",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Sodium?",
+    "expected": "Na",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Magnesium?",
+    "expected": "Mg",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Aluminum?",
+    "expected": "Al",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Silicon?",
+    "expected": "Si",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Phosphorus?",
+    "expected": "P",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Sulfur?",
+    "expected": "S",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Chlorine?",
+    "expected": "Cl",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Argon?",
+    "expected": "Ar",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Potassium?",
+    "expected": "K",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Calcium?",
+    "expected": "Ca",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Scandium?",
+    "expected": "Sc",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Titanium?",
+    "expected": "Ti",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Vanadium?",
+    "expected": "V",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Chromium?",
+    "expected": "Cr",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Manganese?",
+    "expected": "Mn",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Iron?",
+    "expected": "Fe",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Cobalt?",
+    "expected": "Co",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Nickel?",
+    "expected": "Ni",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Copper?",
+    "expected": "Cu",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Zinc?",
+    "expected": "Zn",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Gallium?",
+    "expected": "Ga",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Germanium?",
+    "expected": "Ge",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Arsenic?",
+    "expected": "As",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Selenium?",
+    "expected": "Se",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Bromine?",
+    "expected": "Br",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Krypton?",
+    "expected": "Kr",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Rubidium?",
+    "expected": "Rb",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Strontium?",
+    "expected": "Sr",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Yttrium?",
+    "expected": "Y",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Zirconium?",
+    "expected": "Zr",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Niobium?",
+    "expected": "Nb",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Molybdenum?",
+    "expected": "Mo",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Technetium?",
+    "expected": "Tc",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Ruthenium?",
+    "expected": "Ru",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Rhodium?",
+    "expected": "Rh",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Palladium?",
+    "expected": "Pd",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Silver?",
+    "expected": "Ag",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Cadmium?",
+    "expected": "Cd",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Indium?",
+    "expected": "In",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the chemical symbol for Tin?",
+    "expected": "Sn",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Hydrogen?",
+    "expected": "1",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Helium?",
+    "expected": "2",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Lithium?",
+    "expected": "3",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Beryllium?",
+    "expected": "4",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Boron?",
+    "expected": "5",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Carbon?",
+    "expected": "6",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Nitrogen?",
+    "expected": "7",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Oxygen?",
+    "expected": "8",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Fluorine?",
+    "expected": "9",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Neon?",
+    "expected": "10",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Sodium?",
+    "expected": "11",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Magnesium?",
+    "expected": "12",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Aluminum?",
+    "expected": "13",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Silicon?",
+    "expected": "14",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Phosphorus?",
+    "expected": "15",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Sulfur?",
+    "expected": "16",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Chlorine?",
+    "expected": "17",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Argon?",
+    "expected": "18",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Potassium?",
+    "expected": "19",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Calcium?",
+    "expected": "20",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Scandium?",
+    "expected": "21",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Titanium?",
+    "expected": "22",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Vanadium?",
+    "expected": "23",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Chromium?",
+    "expected": "24",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Manganese?",
+    "expected": "25",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Iron?",
+    "expected": "26",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Cobalt?",
+    "expected": "27",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Nickel?",
+    "expected": "28",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Copper?",
+    "expected": "29",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Zinc?",
+    "expected": "30",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Gallium?",
+    "expected": "31",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Germanium?",
+    "expected": "32",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Arsenic?",
+    "expected": "33",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Selenium?",
+    "expected": "34",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Bromine?",
+    "expected": "35",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Krypton?",
+    "expected": "36",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Rubidium?",
+    "expected": "37",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Strontium?",
+    "expected": "38",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Yttrium?",
+    "expected": "39",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Zirconium?",
+    "expected": "40",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Niobium?",
+    "expected": "41",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Molybdenum?",
+    "expected": "42",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Technetium?",
+    "expected": "43",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Ruthenium?",
+    "expected": "44",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Rhodium?",
+    "expected": "45",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Palladium?",
+    "expected": "46",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Silver?",
+    "expected": "47",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Cadmium?",
+    "expected": "48",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Indium?",
+    "expected": "49",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the atomic number of Tin?",
+    "expected": "50",
+    "metadata": {
+      "category": "science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which planet is known as the Red Planet?",
+    "expected": "Mars",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which planet is the largest in the solar system?",
+    "expected": "Jupiter",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which planet is closest to the Sun?",
+    "expected": "Mercury",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which planet has the most prominent rings?",
+    "expected": "Saturn",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the largest ocean on Earth?",
+    "expected": "Pacific Ocean",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the longest river in the world?",
+    "expected": "Nile",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the tallest mountain above sea level?",
+    "expected": "Mount Everest",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which continent is the Sahara Desert located on?",
+    "expected": "Africa",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "How many continents are there on Earth?",
+    "expected": "7",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "How many days are there in a leap year?",
+    "expected": "366",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "How many hours are there in a day?",
+    "expected": "24",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "How many minutes are there in an hour?",
+    "expected": "60",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the freezing point of water in Celsius?",
+    "expected": "0",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the boiling point of water in Celsius?",
+    "expected": "100",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What gas do plants absorb for photosynthesis?",
+    "expected": "Carbon dioxide",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What gas do humans need to breathe to survive?",
+    "expected": "Oxygen",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the largest mammal on Earth?",
+    "expected": "Blue whale",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the fastest land animal?",
+    "expected": "Cheetah",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which bird is known for being unable to fly and living in Antarctica?",
+    "expected": "Penguin",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which animal is known as the king of the jungle?",
+    "expected": "Lion",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who wrote Romeo and Juliet?",
+    "expected": "William Shakespeare",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who painted the Mona Lisa?",
+    "expected": "Leonardo da Vinci",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who developed the theory of relativity?",
+    "expected": "Albert Einstein",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who discovered gravity after observing a falling apple?",
+    "expected": "Isaac Newton",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Who was the first person to walk on the Moon?",
+    "expected": "Neil Armstrong",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does CPU stand for?",
+    "expected": "Central Processing Unit",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does RAM stand for?",
+    "expected": "Random Access Memory",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does URL stand for?",
+    "expected": "Uniform Resource Locator",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does HTML stand for?",
+    "expected": "HyperText Markup Language",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does HTTP stand for?",
+    "expected": "HyperText Transfer Protocol",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does GPS stand for?",
+    "expected": "Global Positioning System",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does USB stand for?",
+    "expected": "Universal Serial Bus",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What does PDF stand for?",
+    "expected": "Portable Document Format",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which device is primarily used to connect a computer to a network?",
+    "expected": "Router",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which programming language is commonly used for web pages along with HTML and CSS?",
+    "expected": "JavaScript",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which database language is used to query relational databases?",
+    "expected": "SQL",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "Which open-source operating system kernel powers many Linux distributions?",
+    "expected": "Linux",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "type": "factual",
+    "prompt": "What is the binary value of decimal 0?",
+    "expected": "0",
+    "metadata": {
+      "category": "general",
+      "difficulty": "easy"
+    }
+  }
+]

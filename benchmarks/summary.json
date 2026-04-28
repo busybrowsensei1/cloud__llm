@@ -1,0 +1,452 @@
+[
+  {
+    "type": "summary",
+    "prompt": "Artificial intelligence automates routine tasks and helps people make decisions from data.",
+    "expected": "AI automates tasks and supports data-driven decisions.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Remote work offers flexibility and saves commuting time but can make collaboration harder.",
+    "expected": "Remote work increases flexibility but can make collaboration harder.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Electric vehicles reduce tailpipe emissions but still depend on battery production and charging networks.",
+    "expected": "Electric vehicles lower emissions but rely on batteries and charging infrastructure.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Online education broadens access to learning but can struggle with engagement and completion.",
+    "expected": "Online education expands access but can make engagement harder.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Cybersecurity improves through strong passwords, software updates, and employee awareness.",
+    "expected": "Cybersecurity improves with good password habits, updates, and training.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Cloud computing lets organizations scale services quickly without owning all physical hardware.",
+    "expected": "Cloud computing helps organizations scale without managing all hardware.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Solar energy creates electricity from sunlight and can lower long-term energy costs.",
+    "expected": "Solar energy generates electricity from sunlight and can reduce energy costs.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Public transportation reduces traffic congestion and pollution when systems are reliable and affordable.",
+    "expected": "Reliable public transportation can reduce congestion and pollution.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Exercise improves heart health, strengthens muscles, and helps lower stress.",
+    "expected": "Exercise supports physical health and reduces stress.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Healthy diets lower the risk of chronic disease and support long-term well-being.",
+    "expected": "Healthy diets reduce disease risk and support long-term health.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Blockchain can improve traceability and transparency but still faces regulation and scale challenges.",
+    "expected": "Blockchain improves transparency but faces regulation and scalability challenges.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Space exploration drives scientific discovery and innovation but requires large budgets and careful planning.",
+    "expected": "Space exploration advances science but requires high investment and planning.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Recycling reduces landfill waste and conserves materials when sorting systems work well.",
+    "expected": "Recycling cuts waste and conserves materials when systems work effectively.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Water conservation helps communities protect freshwater supplies during growing demand.",
+    "expected": "Water conservation protects limited freshwater supplies.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Vaccination prevents many infectious diseases and protects communities through wider immunity.",
+    "expected": "Vaccination prevents disease and helps protect communities.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Data privacy matters because people increasingly share personal information across digital services.",
+    "expected": "Data privacy is increasingly important as more personal data is shared online.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "5G networks offer faster connectivity and lower latency for many mobile applications.",
+    "expected": "5G provides faster and lower-latency mobile connectivity.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Tourism supports local economies but can strain infrastructure and natural environments.",
+    "expected": "Tourism boosts economies but can pressure infrastructure and the environment.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Urban farming brings food production closer to cities and can shorten supply chains.",
+    "expected": "Urban farming grows food closer to cities and shortens supply chains.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Machine learning finds patterns in data and powers predictions in many applications.",
+    "expected": "Machine learning discovers patterns in data to make predictions.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Libraries provide free access to knowledge, technology, and community programs.",
+    "expected": "Libraries offer free access to information, technology, and programs.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Renewable energy reduces dependence on fossil fuels and supports cleaner power generation.",
+    "expected": "Renewable energy lowers fossil-fuel dependence and supports cleaner power.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Smartphones combine communication, internet access, and software tools in one device.",
+    "expected": "Smartphones combine communication, internet access, and tools in one device.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Mental health awareness encourages early support and reduces stigma around treatment.",
+    "expected": "Mental health awareness promotes early support and reduces stigma.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "E-commerce makes shopping convenient but also increases competition for physical stores.",
+    "expected": "E-commerce adds convenience while increasing pressure on physical retailers.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Deforestation reduces biodiversity and contributes to climate-related problems.",
+    "expected": "Deforestation harms biodiversity and worsens climate problems.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Robotics improves efficiency in manufacturing, logistics, and some forms of service work.",
+    "expected": "Robotics increases efficiency in industry and services.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Digital payments speed up transactions and reduce the need for cash handling.",
+    "expected": "Digital payments make transactions faster and reduce cash use.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Open-source software lets communities inspect, improve, and share code collaboratively.",
+    "expected": "Open-source software enables collaborative improvement and sharing of code.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Biodiversity helps ecosystems stay resilient and support food, water, and climate systems.",
+    "expected": "Biodiversity strengthens resilient ecosystems and essential natural systems.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Video conferencing supports remote communication but can cause fatigue during long meetings.",
+    "expected": "Video conferencing enables remote communication but can cause fatigue.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Electric grids need modernization to support renewable energy and rising demand.",
+    "expected": "Electric grids must modernize to handle renewables and higher demand.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Wearable devices track health metrics and fitness activity for everyday users.",
+    "expected": "Wearables monitor health and fitness metrics.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Food waste represents lost resources and can be reduced through better planning.",
+    "expected": "Food waste wastes resources and can be reduced with better planning.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Autonomous vehicles could improve safety and efficiency but still face regulatory and technical hurdles.",
+    "expected": "Autonomous vehicles may improve transport but still face technical and regulatory hurdles.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Ocean pollution harms marine life and often comes from plastics and untreated waste.",
+    "expected": "Ocean pollution damages marine life and is often driven by plastics and waste.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Financial literacy helps people budget, save, and make informed borrowing decisions.",
+    "expected": "Financial literacy helps people manage money and borrowing wisely.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Agricultural technology can raise crop yields through sensors, automation, and better data.",
+    "expected": "Agricultural technology can improve yields through data and automation.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Telemedicine expands access to healthcare for patients who cannot easily travel.",
+    "expected": "Telemedicine improves healthcare access for patients who cannot travel easily.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Internet of Things connects physical devices to collect data and automate tasks.",
+    "expected": "The Internet of Things connects devices for data collection and automation.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Climate adaptation includes building resilient infrastructure and preparing for extreme weather.",
+    "expected": "Climate adaptation focuses on resilience and preparation for extreme weather.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Virtual reality creates immersive digital environments for training, entertainment, and design.",
+    "expected": "Virtual reality creates immersive environments for training and entertainment.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Museums preserve culture and history while educating the public.",
+    "expected": "Museums preserve culture and educate the public.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Clean water access improves health outcomes and supports community development.",
+    "expected": "Access to clean water improves health and development.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Entrepreneurship creates innovation and jobs but involves uncertainty and financial risk.",
+    "expected": "Entrepreneurship drives innovation and jobs but involves risk.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Teamwork helps people combine strengths and solve larger problems together.",
+    "expected": "Teamwork combines strengths to solve problems more effectively.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Email remains widely used for formal communication and record keeping.",
+    "expected": "Email is still widely used for formal communication and records.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Satellites support communication, navigation, and weather forecasting across the world.",
+    "expected": "Satellites enable communication, navigation, and forecasting.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Air quality affects public health and can improve when emissions are reduced.",
+    "expected": "Air quality influences health and improves when emissions fall.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "type": "summary",
+    "prompt": "Digital archives protect historical records and make them easier to search.",
+    "expected": "Digital archives preserve records and make them easier to access.",
+    "metadata": {
+      "category": "summary",
+      "difficulty": "medium"
+    }
+  }
+]
